@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1740" height="950" viewBox="0 0 1740 950" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#152f46">
+<title>四脚自锁风扇按钮 · Q6 改为 NMOS 并联下拉</title>
+<desc>Q4 与 Q6 均为 2N7002,215。漏极接 PWM，源极接地，栅极分别由 PWM_DRV 经 R10 和 H2 的 1、2 脚控制。R12 从加 12 V 接到 PWM，R13 从 PWM 接地。R14 从加 12 V 接到 Q6 栅极。H2 的 3 脚接加 12 V，4 脚接地。</desc>
+<defs>
+<g id="gnd" stroke="#40586d" fill="none" stroke-linecap="round" stroke-width="4.5"><path d="M-22 0H22M-14 10H14M-5 20H5"/></g>
+<g id="power" stroke="#c14b19" fill="none" stroke-linecap="round" stroke-width="5"><path d="M-20 0H20"/></g>
+<rect id="r" x="-13" y="-32" width="26" height="64" stroke="#892d28" stroke-width="4" fill="#fff"/>
+<g id="nmos" fill="none" stroke="#892d28" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5">
+<path d="M-94 0H-71M-71 -51V51M-58 -51V-28M-58 -12V12M-58 28V51M-58 -40H0V-70M-58 40H0V70M-58 0H0V40"/>
+<path d="M-53 0L-32 -10V10Z" fill="#892d28" stroke-width="2"/>
+<circle cy="40" r="3" fill="#892d28"/>
+<path d="M0 -53H43V-13M0 53H43V13M27 -13H59M29 13H57L43 -13Z" stroke-width="4"/>
+</g>
+</defs>
+<rect width="1740" height="950" fill="#f0f5f9"/>
+<rect width="1740" height="111" fill="#122d43"/>
+<text x="51" y="72" fill="white" font-weight="bold" font-size="40">四脚自锁按钮　｜　Q6 改用 NMOS 拉低 PWM</text>
+<text x="1686" y="69" fill="#d4e9f5" text-anchor="end" font-size="27">Q4、Q6 均用 2N7002,215</text>
+<rect x="30" y="137" width="1680" height="655" rx="20" fill="#fff" stroke="#d9e3ec" stroke-width="2"/>
+<rect x="870" y="346" width="807" height="418" rx="16" fill="#f1faf7"/>
+<text x="67" y="210" font-size="30" font-weight="bold">原调速部分保持不变</text>
+<text x="67" y="251" font-size="24" fill="#526b7e">Q4 和 Q6 的漏极都接蓝线，栅极分开接。</text>
+<text x="1090" y="194" font-weight="bold" fill="#235fb2" font-size="27">PWM 输出</text>
+<text x="1090" y="233" font-size="24" fill="#526b7e">同时接两颗风扇的蓝色信号线</text>
+<path d="M1124 250V295" stroke="#86a8d1" stroke-width="2.5" stroke-dasharray="5 5"/>
+<g stroke-linejoin="round" stroke-linecap="round" stroke-width="5.5" fill="none">
+<path d="M470 440V309H1653M725 286V546M1480 309V440" stroke="#2166bd"/>
+<path d="M725 222V205M1220 380V409M1034 626H1120V608" stroke="#c14b19"/>
+<path d="M75 510H205M269 510H376M326 510V577" stroke="#456582"/>
+<path d="M326 641V718M470 580V718M725 610V718M1480 580V718M1034 684H1120V718" stroke="#40586d"/>
+<path d="M1034 510H1386M1034 568H1120V510M1220 473V510" stroke="#008062"/>
+</g>
+<path d="M1650 297L1674 309L1650 321Z" fill="#2166bd"/>
+<circle cx="75" cy="510" r="6" stroke="#456582" stroke-width="3.5" fill="white"/>
+<circle cx="326" cy="510" r="7.5" fill="#456582"/>
+<circle cx="725" cy="309" r="9" fill="#2166bd"/>
+<circle cx="1480" cy="309" r="9" fill="#2166bd"/>
+<circle cx="1120" cy="510" r="8" fill="#008062"/><circle cx="1220" cy="510" r="8" fill="#008062"/>
+<use href="#power" x="725" y="205"/><use href="#power" x="1220" y="380"/><use href="#power" x="1120" y="608"/>
+<use href="#r" x="725" y="254"/><use href="#r" x="725" y="578"/>
+<use href="#r" x="1220" y="441"/><use href="#r" transform="translate(237 510)rotate(90)"/><use href="#r" x="326" y="609"/>
+<use href="#nmos" x="470" y="510"/><use href="#nmos" x="1480" y="510"/>
+<use href="#gnd" x="326" y="718"/><use href="#gnd" x="470" y="718"/><use href="#gnd" x="725" y="718"/>
+<use href="#gnd" x="1120" y="718"/><use href="#gnd" x="1480" y="718"/>
+<g font-weight="bold" fill="#c14b19" font-size="26">
+<text x="725" y="187" text-anchor="middle">+12 V</text>
+<text x="1257" y="389">+12 V</text>
+<text x="1156" y="619">+12 V</text>
+</g>
+<g font-weight="bold">
+<text x="760" y="248">R12</text><text x="760" y="283" fill="#195aaa">6.8 kΩ</text>
+<text x="760" y="574">R13</text><text x="760" y="609" fill="#195aaa">10 kΩ</text>
+<text x="1181" y="434" text-anchor="end">R14</text><text x="1181" y="468" text-anchor="end">10 kΩ</text>
+<text x="237" y="433" text-anchor="middle">R10</text><text x="237" y="468" text-anchor="middle">6.8 kΩ</text>
+<text x="289" y="605" text-anchor="end">R11</text><text x="289" y="640" text-anchor="end">100 kΩ</text>
+<text x="68" y="551" fill="#405f7b">PWM_DRV</text>
+<text x="508" y="391" font-size="30">Q4</text><text x="508" y="426" font-size="23">2N7002,215</text>
+<text x="1516" y="391" font-size="30" fill="#00674e">Q6</text><text x="1516" y="426" font-size="23">2N7002,215</text>
+<text x="1548" y="468" fill="#2166bd">3 · D</text>
+<text x="1377" y="489" fill="#007859" text-anchor="end">1 · G</text>
+<text x="1548" y="593" fill="#40586d">2 · S</text>
+<text x="1157" y="718" fill="#40586d">GND</text>
+<text x="1519" y="717" fill="#40586d">GND</text>
+</g>
+<text x="900" y="394" fill="#00634e" font-weight="bold" font-size="27">H2　原接线不变</text>
+<text x="900" y="435" fill="#486c63" font-size="22">12 V 带灯自锁按钮</text>
+<rect x="973" y="478" width="61" height="238" rx="9" fill="#fff" stroke="#892d28" stroke-width="3.5"/>
+<g font-size="25" font-weight="bold" text-anchor="middle">
+<text x="1004" y="519">1</text><text x="1004" y="577">2</text><text x="1004" y="635">3</text><text x="1004" y="693">4</text>
+</g>
+<g text-anchor="end" font-weight="bold">
+<text x="954" y="519" fill="#00785e">NO</text><text x="954" y="577" fill="#00785e">LED−</text>
+<text x="954" y="635" fill="#bf481b">LED+</text><text x="954" y="693" fill="#40586d">NO</text>
+</g>
+<text x="1154" y="562" fill="#00785e" font-size="23" font-weight="bold">1、2 脚并接栅极</text>
+<rect x="30" y="814" width="824" height="106" rx="16" fill="#d9f4e9"/>
+<rect x="875" y="814" width="835" height="106" rx="16" fill="#e1e9f1"/>
+<g font-size="27" font-weight="bold">
+<text x="65" y="878" fill="#00664c">按下锁定　灯亮，Q6 截止，Q4 正常调速</text>
+<text x="910" y="878">再按弹起　灯灭，Q6 导通，PWM 拉低停转</text>
+</g>
+</svg>

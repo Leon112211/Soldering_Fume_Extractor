@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680" font-family="Microsoft YaHei, sans-serif" fill="#142f46" role="img" aria-labelledby="title desc">
+ <title id="title">防反接后的 12 V 电源滤波</title>
+ <desc id="desc">从 Q1 源极与 D1 阴极的公共节点向右引出 +12V。电解电容 C1 正极接 +12V，负极接地。无极性陶瓷电容 C2 与 C1 并联。栅极下拉电阻 R1 保持原接法。</desc>
+ <rect width="1280" height="680" fill="white"/>
+ <path d="M48 36V76" stroke="#087760" stroke-width="8"/>
+ <text x="71" y="68" font-size="34" font-weight="700">12 V 电源滤波</text>
+ <text x="1232" y="66" font-size="22" text-anchor="end" fill="#4c6277">焊烟吸附器　/　电源输入级</text>
+ <path d="M44 101H1236" stroke="#c4d2dc" stroke-width="2"/>
+ <rect x="664" y="129" rx="18" width="572" height="506" fill="#eef9f6"/>
+ <text x="689" y="172" font-size="25" font-weight="700" fill="#086d5c">新增滤波电容</text>
+ <g stroke="#087760" stroke-width="5" stroke-linejoin="round" fill="none">
+  <path d="M46 259H158M358 259H494V337M318 372V507M318 449H494V405M318 575V600"/>
+  <path d="M494 259H1164V217M747 259V370M747 403V536H1000V403M1000 370V259M873 536V579"/>
+  <path d="M291 600h54m-45 11h36m-27 11h18M846 579h54m-45 11h36m-27 11h18M1140 217h48"/>
+ </g>
+ <g fill="#087760">
+  <path d="M41 247L63 259L41 271Z"/>
+  <circle cx="318" cy="449" r="7"/><circle cx="494" cy="259" r="8"/>
+  <circle cx="747" cy="259" r="7"/><circle cx="1000" cy="259" r="7"/><circle cx="873" cy="536" r="7"/>
+ </g>
+ <g stroke="#952f2b" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M158 259H198V311M318 311V259H358M258 311V259H318M178 311H218M238 311H278M298 311H338M178 330H338M318 330V372"/>
+  <path d="M177 259V204H339V259M271 185V223"/>
+  <path d="M258 268L248 291H268ZM240 185L271 204L240 223Z" fill="#952f2b" stroke="none"/>
+  <circle cx="177" cy="259" r="3" fill="#952f2b"/><circle cx="339" cy="259" r="3" fill="#952f2b"/><circle cx="318" cy="259" r="3" fill="#952f2b"/>
+  <path d="M494 337V355M494 387V405M472 366L483 355H505L516 344M473 387H515L494 355Z"/>
+  <rect x="303" y="507" width="30" height="68"/>
+  <path d="M747 370V380M716 380H778M716 400Q747 385 778 400M747 392.5V403M1000 370V380M969 380H1031M969 395H1031M1000 395V403" stroke-width="5"/>
+  <path d="M702 350H724M713 339V361M702 427H724" stroke-width="4"/>
+ </g>
+ <g font-size="25" font-weight="700">
+  <text x="258" y="159" text-anchor="middle">Q1　AOD4185</text>
+  <text x="160" y="297" text-anchor="end">D</text><text x="359" y="297">S</text><text x="337" y="373">G</text>
+  <text x="535" y="360">D1</text><text x="357" y="535">R1</text>
+  <text x="795" y="353">C1</text><text x="1049" y="353">C2</text>
+ </g>
+ <g font-size="22">
+  <text x="43" y="235">来自 F1</text>
+  <text x="535" y="395">15 V</text><text x="357" y="570">10 kΩ</text>
+  <text x="795" y="391">220 µF</text><text x="795" y="425">25 V</text>
+  <text x="1049" y="391">100 nF</text><text x="1049" y="425">50 V</text>
+  <g fill="#4c6277">
+   <text x="795" y="467">铝电解</text><text x="1049" y="467">X7R 陶瓷</text>
+   <text x="452" y="360" text-anchor="end">K</text><text x="452" y="402" text-anchor="end">A</text>
+  </g>
+ </g>
+ <g fill="#126094" font-weight="700" font-size="25">
+  <text x="1164" y="201" text-anchor="middle" font-size="30">+12V</text>
+  <text x="272" y="619" text-anchor="end">GND</text>
+  <text x="918" y="598">GND</text>
+ </g>
+ <circle cx="494" cy="259" r="18" fill="none" stroke="#b85a0a" stroke-width="3" stroke-dasharray="5 4"/>
+ <path d="M494 196V229M486 220L494 230L502 220" stroke="#b85a0a" stroke-width="3" fill="none"/>
+ <text x="494" y="180" font-size="24" text-anchor="middle" fill="#a64900" font-weight="700">从这里向右引线</text>
+</svg>

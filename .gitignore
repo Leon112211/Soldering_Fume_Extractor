@@ -1,0 +1,19 @@
+# EasyEDA Pro auto-backups & temp files
+*_backup/
+*.bak
+*.tmp
+
+# Office temp files
+~$*.xlsx
+~$*.xls
+~$*.docx
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache
+__pycache__/
+*.py[cod]

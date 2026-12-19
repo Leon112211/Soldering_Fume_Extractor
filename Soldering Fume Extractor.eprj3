@@ -1,0 +1,96 @@
+{
+  "name": "Soldering Fume Extractor",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-14 19:56:57",
+  "updated_at": "2026-12-14 19:56:57",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "5f606ff634d9b74d",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "336e034332331aea": {
+        "uuid": "336e034332331aea",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "aed2ee42838566d4": {
+        "uuid": "aed2ee42838566d4",
+        "name": "Schematic1",
+        "board": "336e034332331aea",
+        "source": "",
+        "version": "1797623298562",
+        "updateTime": 1797623298562
+      }
+    },
+    "sheets": {
+      "f371c3a9fd29e270": {
+        "uuid": "f371c3a9fd29e270",
+        "title": "P1",
+        "schematic_uuid": "aed2ee42838566d4",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797623298562",
+        "updateTime": 1797623298562
+      }
+    },
+    "pcbs": {
+      "c4e69f1013922a17": {
+        "uuid": "c4e69f1013922a17",
+        "title": "PCB1",
+        "board": "336e034332331aea",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797667042967",
+        "updateTime": 1797667042967
+      }
+    },
+    "panels": {
+      "3ed3be3840b73d1a": {
+        "uuid": "3ed3be3840b73d1a",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "5f606ff634d9b74d",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

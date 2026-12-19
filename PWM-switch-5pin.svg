@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="670" viewBox="0 0 1280 670" font-family="Microsoft YaHei, sans-serif" fill="#132e44" font-size="28">
+<rect width="1280" height="670" fill="#fff"/>
+<rect width="1280" height="92" fill="#132e44"/>
+<g fill="white" font-weight="bold" font-size="36">
+<text x="42" y="59">五脚自锁按钮　只接三根线</text></g>
+<text x="1236" y="57" text-anchor="end" font-size="25" fill="#c8e2ea">16 mm　/　1NO + 1NC　/　12 V 指示灯</text>
+<rect x="36" y="126" width="331" height="382" rx="18" fill="#f2f6fa"/>
+<rect x="701" y="126" width="543" height="382" rx="18" fill="#f2f6fa"/>
+<g font-weight="bold"><text x="76" y="175">主板 H1</text><text x="738" y="175">按钮端子</text></g>
+<text x="1212" y="175" fill="#536a7d" text-anchor="end" font-size="22">按标识接线，位置仅示意</text>
+<g stroke-width="6" stroke-linecap="round" fill="none">
+<path stroke="#226ab7" d="M322 239H752"/>
+<path stroke="#c44b22" d="M322 385H752"/>
+<path stroke="#344d61" d="M322 458H752"/>
+<path stroke="#078065" d="M1008 240H1055Q1070 240 1070 255V370Q1070 385 1055 385H1008"/>
+</g>
+<g fill="#fff" stroke-width="5">
+<g stroke="#226ab7"><circle cx="322" cy="239" r="10"/><circle cx="752" cy="239" r="10"/></g>
+<circle cx="322" cy="312" r="10" stroke="#adbdca"/>
+<g stroke="#c44b22"><circle cx="322" cy="385" r="10"/><circle cx="752" cy="385" r="10"/></g>
+<g stroke="#344d61"><circle cx="322" cy="458" r="10"/><circle cx="752" cy="458" r="10"/></g>
+<g stroke="#078065"><circle cx="1008" cy="240" r="10"/><circle cx="1008" cy="385" r="10"/></g>
+</g>
+<g font-weight="bold" font-size="29">
+<g fill="#226ab7"><text x="75" y="249">1　PWM</text><text x="783" y="249">NC 常闭</text></g>
+<text x="75" y="322" fill="#617689">2　留空</text>
+<g fill="#c44b22"><text x="75" y="395">3　+12 V</text><text x="783" y="395">LED+</text></g>
+<text x="75" y="468">4　GND</text><text x="783" y="468">COM 公共端</text>
+<g fill="#05755e"><text x="978" y="250" text-anchor="end">NO</text><text x="978" y="395" text-anchor="end">LED−</text>
+<text x="1094" y="305" font-size="24">用短线</text><text x="1094" y="339" font-size="24">直接相连</text></g>
+</g>
+<rect x="36" y="542" width="590" height="94" rx="16" fill="#ddf7ed"/>
+<rect x="654" y="542" width="590" height="94" rx="16" fill="#edf2f6"/>
+<g font-weight="bold" font-size="29" text-anchor="middle"><text x="331" y="600" fill="#08654c">按下锁定　灯亮，开启 PWM 调速</text>
+<text x="949" y="600">再按弹起　灯灭，风扇停转</text></g></svg>

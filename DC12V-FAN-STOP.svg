@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="944" viewBox="0 0 1560 944" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#142f46">
+<title>风扇自锁按钮接线图 | H1、R9、Q3</title>
+<desc>按钮一对常开触点接 H1 的 1 和 4，独立 12 V 指示灯的负极接 2，正极接 3。板上 1 和 2 相连，经 R9 上拉并接到 Q3 栅极。Q3 漏极接原 PWM 输出，源极接地。</desc>
+<defs>
+<g id="ground" fill="none" stroke="#394f63" stroke-width="4.5" stroke-linecap="round"><path d="M-21 0H21M-13 10H13M-5 20H5"/></g>
+<g id="pin"><rect x="-30" y="-28" width="60" height="56" rx="9" fill="white" stroke="#9ab1c3" stroke-width="2"/></g>
+<g id="pwr" stroke="#c95122" stroke-width="4.5" stroke-linecap="round"><path d="M-20 0H20"/></g>
+</defs>
+<rect width="1560" height="944" fill="#f2f6fa"/>
+<rect width="1560" height="128" fill="#132e44"/>
+<rect x="47" y="34" width="6" height="62" rx="3" fill="#51e1b6"/>
+<text x="77" y="81" font-size="43" font-weight="bold" fill="white">风扇自锁按钮接线图</text>
+<text x="1509" y="78" text-anchor="end" fill="#def2fa" font-size="26">16 mm 四脚按钮　 /　独立 12 V 指示灯　 /　双风扇共用 PWM</text>
+<rect x="34" y="156" width="1492" height="535" rx="20" fill="white" stroke="#d6e1e9" stroke-width="2"/>
+<path d="M568 233V651" stroke="#b3c7d4" stroke-dasharray="6 9" stroke-width="2"/>
+<g font-size="25" font-weight="bold">
+<text x="70" y="209">按钮内部</text>
+<text x="568" y="209" text-anchor="middle">H1　2.54 mm</text>
+<text x="711" y="209">PCB 接线</text>
+<text x="1486" y="209" text-anchor="end" fill="#2867b3">原调速电路</text>
+</g>
+<text x="197" y="209" fill="#5b7386" font-size="21">按功能接线，非脚位图</text>
+<rect x="518" y="313" width="100" height="334" rx="14" fill="#e5eef5" stroke="#bacbd7" stroke-width="2"/>
+<g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M109 436V350H538M324 462V437H538M598 350H1060M598 437H692V350M878 350V321" stroke="#087760"/>
+<path d="M109 524V611H538M598 611H692V635M1138 391V568" stroke="#394f63"/>
+<path d="M324 498V524H538M598 524H692V505M878 253V271" stroke="#c95122"/>
+<path d="M1138 308V264H1295" stroke="#2867b3"/>
+</g>
+<g fill="#087760"><circle cx="692" cy="350" r="7.5"/><circle cx="878" cy="350" r="7.5"/></g>
+<g stroke="#952f2b" stroke-width="4.5" fill="white" stroke-linejoin="round" stroke-linecap="round">
+<path d="M109 524L161 447"/>
+<circle cx="109" cy="436" r="8"/><circle cx="109" cy="524" r="8"/>
+<path d="M305 462H343M306 498H342L324 462Z" fill="#952f2b"/>
+<path d="M346 475L365 456M359 457L366 455L365 462M355 491L374 472M368 473L375 471L374 478" stroke-width="3"/>
+<path d="M866 271H890V321H866Z"/>
+<path d="M1060 350H1078M1078 300V400M1090 300V324M1090 338V362M1090 376V400M1090 312H1138V308M1090 388H1138V391M1090 350H1138V388" fill="none"/>
+<path d="M1094 350L1112 341V359Z" fill="#952f2b" stroke-width="2"/>
+<circle cx="1138" cy="388" r="3" fill="#952f2b"/>
+</g>
+<g font-weight="bold" font-size="23">
+<text x="127" y="334" fill="#087760">NO ①</text>
+<text x="127" y="594" fill="#394f63">NO ②</text>
+<text x="175" y="477">常开</text><text x="175" y="507">触点</text>
+<text x="390" y="422" fill="#087760">LED −</text>
+<text x="390" y="510" fill="#c95122">LED +</text>
+<text x="339" y="566" fill="#5b7386" font-size="21">12 V 指示灯</text>
+</g>
+<use href="#pin" x="568" y="350"/><use href="#pin" x="568" y="437"/><use href="#pin" x="568" y="524"/><use href="#pin" x="568" y="611"/>
+<g text-anchor="middle" font-size="27" font-weight="bold">
+<text x="568" y="360">1</text><text x="568" y="447">2</text><text x="568" y="534">3</text><text x="568" y="621">4</text>
+</g>
+<use href="#ground" x="692" y="635"/><use href="#ground" x="1138" y="568"/>
+<use href="#pwr" x="692" y="505"/><use href="#pwr" x="878" y="253"/>
+<g font-size="24" font-weight="bold">
+<text x="720" y="333" fill="#087760">FAN_STOP</text>
+<text x="724" y="442" fill="#087760">1、2 脚在板上相连</text>
+<text x="724" y="522" fill="#c95122">+12 V</text>
+<text x="724" y="620" fill="#394f63">GND</text>
+<text x="878" y="235" text-anchor="middle" fill="#c95122">+12 V</text>
+<text x="906" y="288">R9</text><text x="906" y="318">10 kΩ</text>
+<text x="977" y="386" fill="#087760">1 · G</text>
+<text x="1161" y="315" fill="#2867b3">3 · D</text>
+<text x="1161" y="424" fill="#394f63">2 · S</text>
+<text x="1138" y="625" text-anchor="middle" fill="#394f63">GND</text>
+</g>
+<rect x="1295" y="235" width="193" height="58" rx="11" fill="#e9f3ff" stroke="#2867b3" stroke-width="2.5"/>
+<text x="1391" y="273" text-anchor="middle" fill="#235da4" font-size="27" font-weight="bold">PWM</text>
+<text x="1391" y="332" text-anchor="middle" fill="#235da4" font-size="22">接 Q2 漏极与</text>
+<text x="1391" y="365" text-anchor="middle" fill="#235da4" font-size="22">R7、R8 的交点</text>
+<text x="1181" y="493" font-weight="bold" font-size="28">Q3　2N7002</text>
+<text x="1181" y="530" fill="#5b7386">N 沟道 MOS 管</text>
+<text x="1181" y="564" fill="#5b7386">SOT-23</text>
+<rect x="34" y="715" width="1492" height="178" rx="19" fill="white" stroke="#d6e1e9" stroke-width="2"/>
+<rect x="35" y="804" width="1490" height="88" rx="18" fill="#e0f5ef"/>
+<path d="M35 805H1525" stroke="#d6e1e9" stroke-width="2"/>
+<g font-size="25">
+<circle cx="82" cy="759" r="11" fill="white" stroke="#7790a3" stroke-width="4"/>
+<circle cx="82" cy="848" r="13" fill="#078266"/>
+<text x="116" y="768" font-weight="bold">未按下　灯灭</text>
+<text x="116" y="857" font-weight="bold" fill="#006c55">按下锁定　灯亮</text>
+<text x="362" y="768">NO 断开</text><text x="362" y="857">NO 闭合</text>
+<text x="555" y="768">栅极约 12 V</text><text x="555" y="857">栅极 0 V</text>
+<text x="813" y="768">Q3 导通</text><text x="813" y="857">Q3 截止</text>
+<text x="1013" y="768" font-weight="bold">PWM 拉低，风扇停转</text>
+<text x="1013" y="857" font-weight="bold" fill="#006c55">恢复 PWM 调速，转速由旋钮决定</text>
+</g>
+<text x="780" y="928" text-anchor="middle" fill="#486276" font-size="21">风扇的 12 V 供电保持接通。指示灯表示已允许调速，不能用来判断风扇是否实际转动。</text>
+</svg>

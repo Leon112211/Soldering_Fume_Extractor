@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1020" viewBox="0 0 1540 1020" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#142f46">
+ <title>双风扇同步调速 · TLC555 与两路开漏输出</title>
+ <desc>U2 采用 SOIC-8。8 和 4 接 12V，1 接地，5 经 C5 接地，7 不接，2 与 6 连到 TIM。3 脚 PWM_DRV 通过 R2 及一对反向导引二极管接到电位器两端，滑臂接 TIM，C6 从 TIM 接地。PWM_DRV 经 R3 和 R5 分别驱动 Q2 和 Q3。每个漏极只接对应风扇的 PWM 输入。</desc>
+ <defs>
+  <g id="gnd" fill="none" stroke="#087760" stroke-width="4" stroke-linecap="round"><path d="M-19 0H19M-12 9H12M-5 18H5"/></g>
+  <g id="dot"><circle r="6.4" fill="#087760"/></g>
+  <g id="cap" stroke="#952f2b" fill="none" stroke-width="4.5"><path d="M0 -26V-6M-21 -6H21M-21 6H21M0 6V26"/></g>
+  <g id="res" stroke="#952f2b" fill="none" stroke-width="4"><path d="M-55 0H-33M33 0H55M-33 -12H33V12H-33Z"/></g>
+  <g id="diode" stroke="#952f2b" stroke-width="4" stroke-linejoin="round"><path d="M-42 0H-15M15 0H42M15 -21V21"/><path d="M-15 -18L15 0L-15 18Z" fill="#952f2b"/></g>
+  <g id="output">
+   <path d="M15 109H174M284 109H423M335 109V140M335 250V264M511 51V25H675M511 168V264" fill="none" stroke="#087760" stroke-width="4"/>
+   <use href="#gnd" x="335" y="264"/><use href="#gnd" x="511" y="264"/>
+   <use href="#dot" x="335" y="109"/>
+   <use href="#res" x="229" y="109"/><use href="#res" transform="translate(335 195) rotate(90)"/>
+   <g stroke="#952f2b" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M423 109H451M451 66V152M462 66V88M462 98V120M462 130V152M462 77H511V51M462 141H511V168M462 109H511V141"/>
+    <path d="M467 109L484 100V118Z" fill="#952f2b" stroke-width="2"/>
+    <circle cx="511" cy="141" r="3" fill="#952f2b"/>
+   </g>
+   <text x="15" y="95" class="net">PWM_DRV</text>
+   <text x="229" y="158" text-anchor="middle">1 kΩ</text>
+   <text x="296" y="218" text-anchor="end">100 kΩ</text>
+   <text x="550" y="138">2N7002</text>
+   <g font-size="21" fill="#41576a"><text x="390" y="94">1 G</text><text x="534" y="62">3 D</text><text x="534" y="182">2 S</text></g>
+  </g>
+ </defs>
+ <style>.net{font-weight:700;fill:#115e96}.part{font-weight:700}.section{font-weight:700;fill:#086d5c;font-size:26px}</style>
+ <rect width="1540" height="1020" fill="white"/>
+ <path d="M44 33V74" stroke="#087760" stroke-width="8"/>
+ <text x="68" y="65" font-size="34" class="part">双风扇同步调速</text>
+ <text x="1494" y="63" text-anchor="end" fill="#496177">12 V 供电　/　单旋钮　/　目标频率约 25 kHz</text>
+ <path d="M40 98H1500M770 120V566M40 593H1500M770 666V932" stroke="#cbdae2" stroke-width="2"/>
+ <text x="44" y="149" class="section">01　定时器与电源去耦</text>
+ <text x="806" y="149" class="section">02　旋钮调节占空比</text>
+ <text x="44" y="643" class="section">03　两路开漏输出</text>
+ <text x="1494" y="644" text-anchor="end" fill="#496177">输出端由风扇内部上拉（待确认），板上不接 12V 上拉</text>
+ <rect x="359" y="244" width="179" height="230" rx="5" fill="#f7f9fb" stroke="#952f2b" stroke-width="3"/>
+ <text x="448" y="213" text-anchor="middle" class="part">U2　TLC555（SOIC-8）</text>
+ <g stroke="#952f2b" stroke-width="4" fill="none">
+  <path d="M319 275H359M319 330H359M319 385H359M319 440H359M538 275H578M538 330H578M538 385H578M538 440H578"/>
+ </g>
+ <g font-size="20">
+  <text x="335" y="264">8</text><text x="335" y="319">4</text><text x="335" y="374">2</text><text x="335" y="429">6</text>
+  <text x="548" y="264">3</text><text x="548" y="319">7</text><text x="548" y="374">5</text><text x="548" y="429">1</text>
+  <text x="370" y="282">VDD</text><text x="370" y="337">RESET</text><text x="370" y="392">TRIG</text><text x="370" y="447">THRES</text>
+  <g text-anchor="end"><text x="527" y="282">OUT</text><text x="527" y="337">DISCH</text><text x="527" y="392">CONT</text><text x="527" y="447">GND</text></g>
+ </g>
+ <g stroke="#087760" fill="none" stroke-width="4" stroke-linejoin="round">
+  <path d="M72 275H319M72 275V338M178 275V338M72 390V428H178V390M125 428V468M278 228V330H319M258 228H298M319 385H278V440H319M278 385H213"/>
+  <path d="M578 275H730M568 320L588 340M588 320L568 340M578 385H657V426M657 478V518M578 440H591V518"/>
+ </g>
+ <use href="#dot" x="178" y="275"/><use href="#dot" x="278" y="275"/><use href="#dot" x="125" y="428"/><use href="#dot" x="278" y="385"/>
+ <use href="#gnd" x="125" y="468"/><use href="#gnd" x="591" y="518"/><use href="#gnd" x="657" y="518"/>
+ <use href="#cap" x="72" y="364"/><use href="#cap" x="657" y="452"/>
+ <path d="M178 338V357M157 357H199M157 377Q178 365 199 377M178 371V390M141 337H159M150 328V346" fill="none" stroke="#952f2b" stroke-width="4"/>
+ <text x="72" y="213" text-anchor="middle" class="part">C3</text><text x="72" y="248" text-anchor="middle">100 nF</text>
+ <text x="178" y="213" text-anchor="middle" class="part">C4</text><text x="178" y="248" text-anchor="middle">1 µF</text>
+ <text x="278" y="211" text-anchor="middle" class="net">12V</text>
+ <text x="214" y="373" class="net">TIM</text><text x="591" y="263" class="net">PWM_DRV</text>
+ <text x="601" y="338" fill="#496177">不接</text>
+ <text x="688" y="443" class="part">C5</text><text x="683" y="480" font-size="21">10 nF</text>
+ <text x="44" y="550" fill="#496177" font-size="21">C3、C4 靠近 U2 的供电脚</text>
+ <g stroke="#087760" fill="none" stroke-width="4" stroke-linejoin="round">
+  <path d="M802 355H924M1034 355H1052V248H1083M1052 355V462H1083M1167 248H1242V282M1167 462H1242V428M1302 355H1481M1408 355V425M1408 477V520"/>
+ </g>
+ <use href="#dot" x="1052" y="355"/><use href="#dot" x="1408" y="355"/>
+ <use href="#res" x="979" y="355"/><use href="#diode" x="1125" y="248"/><use href="#diode" transform="translate(1125 462) rotate(180)"/>
+ <use href="#cap" x="1408" y="451"/><use href="#gnd" x="1408" y="520"/>
+ <path d="M1242 282V301M1226 301H1258V409H1226ZM1242 409V428M1302 355H1260" stroke="#952f2b" stroke-width="4" fill="none"/>
+ <path d="M1259 355L1278 345V365Z" fill="#952f2b"/>
+ <text x="803" y="340" class="net">PWM_DRV</text>
+ <text x="979" y="319" text-anchor="middle" class="part">R2</text><text x="979" y="403" text-anchor="middle">1 kΩ</text>
+ <text x="1125" y="205" text-anchor="middle" class="part">D2</text><text x="1125" y="299" text-anchor="middle">1N4148</text>
+ <text x="1125" y="421" text-anchor="middle" class="part">D3</text><text x="1125" y="514" text-anchor="middle">1N4148</text>
+ <text x="1262" y="276" class="part">RV1</text><text x="1262" y="310">B50k 线性</text>
+ <text x="1451" y="339" text-anchor="middle" class="net">TIM</text>
+ <text x="1450" y="443" class="part">C6</text><text x="1444" y="478">1 nF</text><text x="1444" y="510">C0G</text>
+ <g fill="#496177" font-size="20"><text x="1211" y="288">1</text><text x="1211" y="433">3</text><text x="1275" y="385">2 滑臂</text></g>
+ <use href="#output" x="32" y="669"/><use href="#output" x="796" y="669"/>
+ <g class="net"><text x="707" y="683" text-anchor="end">FAN1_PWM</text><text x="1471" y="683" text-anchor="end">FAN2_PWM</text></g>
+ <g class="part">
+  <text x="261" y="744" text-anchor="middle">R3</text><text x="328" y="853" text-anchor="end">R4</text><text x="582" y="771">Q2</text>
+  <text x="1025" y="744" text-anchor="middle">R5</text><text x="1092" y="853" text-anchor="end">R6</text><text x="1346" y="771">Q3</text>
+ </g>
+ <text x="770" y="996" text-anchor="middle" font-size="22" fill="#486278">同名网络相连　·　PWM_DRV 仅在板内使用　·　FAN1_PWM 接 CN1 的 3 脚，FAN2_PWM 接 CN2 的 3 脚</text>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#132e44">
+  <title id="title">焊烟吸附器 · 12 V 输入与 P 沟道 MOS 管防反接</title>
+  <desc id="desc">U1 中心正极 1 脚经 F1 接 Q1 漏极，2 脚和 3 脚接地。Q1 源极为受保护的 12 V 输出。栅极经 R1 接地。D1 阴极接源极，阳极接栅极。</desc>
+  <rect width="1400" height="760" fill="#ffffff"/>
+  <g id="header">
+    <rect x="58" y="40" width="7" height="42" rx="2" fill="#008173"/>
+    <text x="86" y="74" font-size="35" font-weight="700">12 V 电源输入与防反接</text>
+    <text x="1340" y="70" text-anchor="end" font-size="21" fill="#4c6277">焊烟吸附器　/　电源输入级</text>
+    <path d="M58 107H1342" stroke="#c4d2dc" stroke-width="2"/>
+  </g>
+  <!-- Electrical nets are grouped by schematic label. -->
+  <g fill="none" stroke="#087760" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path id="VIN" d="M248 290H390"/>
+    <path id="VIN_FUSED" d="M500 290H690"/>
+    <path id="V12_PROTECTED" d="M890 290H1310M1060 290V356"/>
+    <path id="GATE" d="M850 403V532M850 478H1060V424"/>
+    <path id="GND_IN" d="M248 386H304V574M248 455H304"/>
+    <path id="GND_GATE" d="M850 600V626"/>
+  </g>
+  <g id="U1">
+    <g stroke="#952f2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M88 290L104 280H176V300H104Z M176 273H189V307H176Z M189 290H248"/>
+      <path d="M89 386L112 363L135 386H248 M194 455H248"/>
+    </g>
+    <text x="89" y="210" font-size="30" font-weight="700">U1</text>
+    <text x="89" y="244" font-size="21">DC-005H-D025</text>
+    <g font-size="23" text-anchor="middle">
+      <text x="227" y="277">1</text>
+      <text x="227" y="372">2</text>
+      <text x="227" y="442">3</text>
+    </g>
+    <text x="89" y="521" font-size="21" fill="#4c6277">中心正极</text>
+    <text x="89" y="554" font-size="21" fill="#4c6277">外套负极</text>
+  </g>
+  <g id="F1" text-anchor="middle">
+    <path d="M390 290H500 M390 274H500V306H390Z" fill="none" stroke="#952f2b" stroke-width="4.5" stroke-linejoin="round"/>
+    <text x="445" y="210" font-size="30" font-weight="700">F1</text>
+    <text x="445" y="244" font-size="22">6 A 慢断</text>
+    <text x="445" y="353" font-size="20" fill="#4c6277">JFC0603-1600TS</text>
+  </g>
+  <g id="Q1" stroke="#952f2b" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- P-channel MOSFET, drain on the input side. -->
+    <path d="M690 290H730V342 M850 342V290H890 M790 342V290H850"/>
+    <path d="M710 342H750 M770 342H810 M830 342H870 M710 361H870 M850 361V403"/>
+    <path d="M790 299L780 322H800Z" fill="#952f2b" stroke="none"/>
+    <circle cx="850" cy="290" r="5.2" fill="#952f2b" stroke="none"/>
+    <!-- Intrinsic body diode, anode at D, cathode at S. -->
+    <path d="M709 290V235H871V290 M803 216V254"/>
+    <path d="M772 216L803 235L772 254Z" fill="#952f2b" stroke-width="2"/>
+    <g fill="#952f2b" stroke="none">
+      <circle cx="709" cy="290" r="5.2"/><circle cx="871" cy="290" r="5.2"/>
+    </g>
+  </g>
+  <g id="Q1-labels">
+    <text x="790" y="164" font-size="28" text-anchor="middle" font-weight="700">Q1　AOD4185</text>
+    <text x="790" y="198" font-size="19" text-anchor="middle" fill="#4c6277">体二极管</text>
+    <g font-size="24" font-weight="700">
+      <text x="695" y="327" text-anchor="end">D</text>
+      <text x="880" y="327">S</text>
+      <text x="868" y="404">G</text>
+    </g>
+    <text x="678" y="412" font-size="20" fill="#4c6277">P 沟道</text>
+  </g>
+  <g id="D1">
+    <g fill="none" stroke="#952f2b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1060 356V375M1060 405V424M1039 364V375H1081V386"/>
+      <path d="M1041 406H1079L1060 375Z" fill="#952f2b" stroke-width="2"/>
+    </g>
+    <g text-anchor="end" font-size="22">
+      <text x="1017" y="369">阴极 K</text>
+      <text x="1017" y="427">阳极 A</text>
+    </g>
+    <text x="1112" y="370" font-size="28" font-weight="700">D1</text>
+    <text x="1112" y="405" font-size="23">BZT52C15</text>
+    <text x="1112" y="438" font-size="20" fill="#4c6277">15 V 稳压管</text>
+  </g>
+  <g id="R1">
+    <rect x="835" y="532" width="30" height="68" fill="none" stroke="#952f2b" stroke-width="4.5"/>
+    <text x="893" y="559" font-size="26" font-weight="700">R1</text>
+    <text x="893" y="593" font-size="23">10 kΩ</text>
+  </g>
+  <g id="junctions" fill="#087760">
+    <circle cx="304" cy="455" r="7"/><circle cx="1060" cy="290" r="7"/><circle cx="850" cy="478" r="7"/>
+  </g>
+  <g id="ground" stroke="#087760" stroke-linecap="round" fill="none" stroke-width="4.5">
+    <path d="M277 574H331M287 584H321M296 594H312"/>
+    <path d="M823 626H877M833 636H867M842 646H858"/>
+  </g>
+  <g id="labels" font-weight="700" font-size="23" fill="#126094">
+    <text x="315" y="270" text-anchor="middle">VIN</text>
+    <text x="591" y="270" text-anchor="middle">VIN_FUSED</text>
+    <text x="1305" y="263" text-anchor="end">+12V</text>
+    <text x="1305" y="329" text-anchor="end" font-weight="400" font-size="20" fill="#4c6277">保护后输出</text>
+    <text x="304" y="632" text-anchor="middle">GND</text>
+    <text x="792" y="647" text-anchor="end">GND</text>
+    <path d="M1308 279L1330 290L1308 301Z" fill="#087760"/>
+  </g>
+  <g id="notes">
+    <path d="M58 681H1342" stroke="#c4d2dc" stroke-width="2"/>
+    <text x="60" y="727" font-size="21" fill="#304c63">Q1　漏极 D 接保险丝输出，源极 S 接负载。</text>
+    <text x="1340" y="727" text-anchor="end" font-size="21" fill="#304c63">D1　带色环的一端接 S，另一端接 G。</text>
+  </g>
+</svg>

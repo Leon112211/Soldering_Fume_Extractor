@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1080" viewBox="0 0 2000 1080" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#142f46">
+<title>按下开启 PWM，再按关闭 PWM | H1、R9、Q3</title>
+<desc>按钮一对常开触点接 H1 的 1 和 4，独立 12 V 指示灯的负极接 2，正极接 3。板上 1 和 2 相连，经 R9 上拉并接到 Q3 栅极。Q3 漏极接原 PWM 输出，源极接地。</desc>
+<defs>
+<g id="ground" fill="none" stroke="#394f63" stroke-width="4.5" stroke-linecap="round"><path d="M-21 0H21M-13 10H13M-5 20H5"/></g>
+<g id="pin"><rect x="-30" y="-28" width="60" height="56" rx="9" fill="white" stroke="#9ab1c3" stroke-width="2"/></g>
+<g id="pwr" stroke="#c95122" stroke-width="4.5" stroke-linecap="round"><path d="M-20 0H20"/></g>
+</defs>
+
+<rect width="2000" height="1080" fill="#f1f5f9"/>
+<rect width="2000" height="113" fill="#122e44"/>
+<text x="57" y="74" font-size="46" font-weight="bold" fill="white">按下开启 PWM，再按关闭 PWM</text>
+<text x="1945" y="71" text-anchor="end" fill="#cce4ef" font-size="29">双风扇调速　/　16 mm 自锁按钮　/　独立 12 V 指示灯</text>
+<rect x="34" y="138" width="952" height="202" rx="20" fill="#def6ee" stroke="#84ceba" stroke-width="2"/>
+<rect x="1014" y="138" width="952" height="202" rx="20" fill="#fff" stroke="#d6e1e9" stroke-width="2"/>
+<g stroke-width="6" fill="none">
+<circle cx="105" cy="200" r="32" stroke="#0a735b" fill="#0b9275"/><circle cx="105" cy="200" r="21" stroke="#c2ffea"/>
+<circle cx="1085" cy="200" r="32" stroke="#75889a" fill="#ebeff3"/><circle cx="1085" cy="200" r="21" stroke="#a9b8c5"/>
+</g>
+<g font-size="36" font-weight="bold">
+<text x="163" y="212" fill="#00624e">按下锁定　PWM 开启</text>
+<text x="1143" y="212">再按弹起　PWM 关闭</text>
+</g>
+<g font-size="27">
+<text x="76" y="273">灯亮 · NO 闭合 · Q3 截止</text>
+<text x="76" y="312" fill="#00624e" font-weight="bold">风扇按旋钮设定的转速运行</text>
+<text x="1056" y="273">灯灭 · NO 断开 · Q3 导通</text>
+<text x="1056" y="312" font-weight="bold">风扇停转，12 V 供电保持接通</text>
+</g>
+<g fill="none" stroke-width="6" stroke-linejoin="round">
+<path d="M562 254h19v-65h45v65h45v-65h45v65h45v-65h45v65h45v-65h45v65h45" stroke="#1462b4"/>
+<path d="M1542 254H1921" stroke="#526d85"/>
+</g>
+<g text-anchor="middle" font-size="25" font-weight="bold"><text x="751" y="306" fill="#165e9f">风扇蓝线 · 以 50% 占空比为例</text><text x="1731" y="306" fill="#526d85">风扇蓝线 · 持续 0 V</text></g>
+<g transform="translate(0 210)">
+<rect x="34" y="156" width="1932" height="592" rx="20" fill="white" stroke="#d6e1e9" stroke-width="2"/>
+<rect x="60" y="177" width="389" height="58" rx="10" fill="#006e5a"/>
+<text x="254" y="216" font-size="28" font-weight="bold" text-anchor="middle" fill="white">下图为按下锁定时的接线</text>
+<text x="66" y="277" font-size="23" fill="#506779">按钮端子按功能排列，实物以标识为准</text>
+<text x="568" y="221" text-anchor="middle" font-size="26" font-weight="bold">H1</text>
+<text x="568" y="258" text-anchor="middle" font-size="23">2.54 mm</text>
+<path d="M568 282V710" stroke="#b3c7d4" stroke-dasharray="6 9" stroke-width="2"/>
+<circle cx="324" cy="480" r="39" fill="#d2f6e6"/>
+<rect x="518" y="313" width="100" height="334" rx="14" fill="#e5eef5" stroke="#bacbd7" stroke-width="2"/>
+<g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M109 436V350H538M324 462V437H538M598 350H1060M598 437H692V350M878 350V321" stroke="#087760"/>
+<path d="M109 524V611H538M598 611H692V635M1138 391V568" stroke="#394f63"/>
+<path d="M324 498V524H538M598 524H692V505M878 253V271" stroke="#c95122"/>
+<path d="M1138 308V293H1903" stroke="#2867b3"/>
+</g>
+<g fill="#087760"><circle cx="692" cy="350" r="7.5"/><circle cx="878" cy="350" r="7.5"/></g>
+<g stroke="#952f2b" stroke-width="4.5" fill="white" stroke-linejoin="round" stroke-linecap="round">
+<path d="M109 524V436" stroke="#008265" stroke-width="8"/>
+<circle cx="109" cy="436" r="8"/><circle cx="109" cy="524" r="8"/>
+<path d="M305 462H343M306 498H342L324 462Z" stroke="#008265" fill="#008265"/>
+<path d="M346 475L365 456M359 457L366 455L365 462M355 491L374 472M368 473L375 471L374 478" stroke="#008265" stroke-width="3"/>
+<path d="M866 271H890V321H866Z"/>
+<path d="M1060 350H1078M1078 300V400M1090 300V324M1090 338V362M1090 376V400M1090 312H1138V308M1090 388H1138V391M1090 350H1138V388" fill="none"/>
+<path d="M1094 350L1112 341V359Z" fill="#952f2b" stroke-width="2"/>
+<circle cx="1138" cy="388" r="3" fill="#952f2b"/>
+</g>
+<g font-weight="bold" font-size="23">
+<text x="127" y="334" fill="#087760">NO ①</text>
+<text x="127" y="594" fill="#394f63">NO ②</text>
+<text x="141" y="477" fill="#087760">NO 触点</text><text x="141" y="507" fill="#087760">已闭合</text>
+<text x="390" y="422" fill="#087760">LED −</text>
+<text x="390" y="510" fill="#c95122">LED +</text>
+<text x="339" y="566" fill="#5b7386" font-size="21">12 V 灯亮</text>
+</g>
+<use href="#pin" x="568" y="350"/><use href="#pin" x="568" y="437"/><use href="#pin" x="568" y="524"/><use href="#pin" x="568" y="611"/>
+<g text-anchor="middle" font-size="27" font-weight="bold">
+<text x="568" y="360">1</text><text x="568" y="447">2</text><text x="568" y="534">3</text><text x="568" y="621">4</text>
+</g>
+<use href="#ground" x="692" y="635"/><use href="#ground" x="1138" y="568"/>
+<use href="#pwr" x="692" y="505"/><use href="#pwr" x="878" y="253"/>
+<g font-size="24" font-weight="bold">
+<text x="704" y="333" fill="#087760">PWM_EN_N</text>
+<text x="724" y="442" fill="#087760">1、2 脚在板上相连</text>
+<text x="724" y="522" fill="#c95122">+12 V</text>
+<text x="724" y="620" fill="#394f63">GND</text>
+<text x="878" y="232" text-anchor="middle" fill="#c95122">+12 V</text>
+<text x="906" y="288">R9</text><text x="906" y="318">10 kΩ</text>
+<text x="977" y="386" fill="#087760">1 · G</text>
+<text x="1161" y="335" fill="#2867b3">3 · D</text>
+<text x="1161" y="424" fill="#394f63">2 · S</text>
+<text x="1138" y="625" text-anchor="middle" fill="#394f63">GND</text>
+</g>
+
+<text x="724" y="389" font-size="23" fill="#087760">按下为 0 V，允许调速</text>
+<text x="833" y="515" font-weight="bold" font-size="26">Q3　2N7002</text>
+<text x="833" y="553" font-size="23" fill="#087760">截止，解除对蓝线的下拉</text>
+<path d="M1264 191V262M1264 338V712" stroke="#c4cfdb" stroke-dasharray="7 9" stroke-width="2"/>
+<g fill="none" stroke-width="4.5" stroke-linecap="round">
+<path d="M1332 209V224" stroke="#c95122"/>
+<path d="M1332 274V408M1556 293V419" stroke="#2867b3"/>
+<path d="M1332 466V568M1556 499V568M1710 548V568" stroke="#394f63"/>
+<path d="M1634 460H1760M1824 460H1910M1710 460V490" stroke="#087760"/>
+<path d="M1320 224H1344V274H1320ZM1320 408H1344V466H1320ZM1698 490H1722V548H1698ZM1760 448H1824V472H1760Z" stroke="#952f2b"/>
+<g stroke="#952f2b" transform="translate(2694 110) scale(-1 1)">
+<path d="M1060 350H1078M1078 300V400M1090 300V324M1090 338V362M1090 376V400M1090 312H1138V308M1090 388H1138V391M1090 350H1138V388"/>
+<path d="M1094 350L1112 341V359Z" fill="#952f2b"/><circle cx="1138" cy="388" r="3" fill="#952f2b"/></g>
+</g>
+<use href="#pwr" x="1332" y="209"/>
+<use href="#ground" x="1332" y="568"/><use href="#ground" x="1556" y="568"/><use href="#ground" x="1710" y="568"/>
+<circle cx="1332" cy="293" r="8" fill="#2867b3"/><circle cx="1556" cy="293" r="8" fill="#2867b3"/>
+<circle cx="1710" cy="460" r="7.5" fill="#087760"/>
+<path d="M1927 293L1899 279V307Z" fill="#2867b3"/>
+<circle cx="1910" cy="460" r="5" fill="white" stroke="#087760" stroke-width="4"/>
+<g font-size="24" font-weight="bold">
+<text x="1367" y="216" fill="#c95122">+12 V</text>
+<text x="1367" y="261">R7　1.8 kΩ</text>
+<text x="1367" y="427">R8</text><text x="1367" y="458">1.2 kΩ</text>
+<text x="1910" y="263" text-anchor="end" font-size="29" fill="#145fac">PWM 输出到两颗风扇蓝线</text>
+<text x="1590" y="367">Q2</text>
+<text x="1752" y="426" text-anchor="middle">R5　6.8 kΩ</text>
+<text x="1748" y="529">R6　100 kΩ</text>
+<text x="1925" y="495" text-anchor="end" fill="#087760" font-size="22">PWM_DRV</text>
+<g text-anchor="middle" fill="#394f63"><text x="1332" y="625">GND</text><text x="1556" y="625">GND</text><text x="1710" y="625">GND</text></g>
+</g>
+<g font-size="25" font-weight="bold">
+<text x="68" y="712" fill="#00745a">按钮端　NO 接 1、4 脚，LED 负极接 2 脚，正极接 3 脚</text>
+<text x="803" y="712" fill="#00745a">新增　Q3 和 R9</text>
+<text x="1318" y="712" fill="#2867b3">保留　原 Q2 调速电路和 R5～R8</text>
+</g>
+</g>
+<text x="58" y="1011" font-size="28" font-weight="bold">接线要点　将 H1 的 1 脚从 PWM 输出断开，改与 2 脚一起接 Q3 栅极。只有 Q3 漏极接入原 PWM 输出。</text>
+<text x="58" y="1054" font-size="24" fill="#526d85">PWM_EN_N 是原 FAN_STOP 节点的新名称，低电平允许输出。指示灯需为可直接接 12 V 的型号。</text>
+</svg>

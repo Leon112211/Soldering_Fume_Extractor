@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="496" viewBox="0 0 1160 496" font-family="Microsoft YaHei,sans-serif" fill="#223a51">
+<rect width="1160" height="496" fill="white"/><path d="M580 30V466" stroke="#cbd7dd" stroke-width="2"/>
+<g transform="translate(0 0)">
+<text x="290" y="54" font-size="31" text-anchor="middle" font-weight="bold">PMOS　BSS84（你的 Q6）</text>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="5" fill="none">
+<path d="M114 235H187V161M187 235V309M202 161V193M202 219V251M202 277V309" stroke="#732a28"/>
+<path d="M202 177H288V124M288 156H360V215" stroke="#34495e"/>
+<path d="M202 293H288V347M288 315H360V255M288 293V235H202" stroke="#008067"/>
+<path d="M244 221L273 235L244 249Z" stroke="#008067" fill="#008067"/>
+<path d="M340 215H380L360 255Z" stroke="#34495e" fill="white"/>
+<path d="M334 255H386" stroke-width="8" stroke="#dc5c0a"/>
+<path d="M404 255H426" stroke="#dc5c0a" stroke-width="2.5"/>
+</g>
+<g font-size="26" font-weight="bold">
+<text x="288" y="107" text-anchor="middle">D · 3 脚</text>
+<text x="288" y="384" text-anchor="middle" fill="#008067">S · 2 脚</text>
+<text x="98" y="244" text-anchor="end" fill="#732a28">G · 1</text>
+<text x="439" y="264" fill="#bd4c00">阴极</text>
+</g>
+<rect x="55" y="410" width="470" height="62" fill="#ecf4f6" rx="12"/>
+<text x="290" y="451" font-weight="bold" text-anchor="middle" font-size="26">体二极管横杠接 S（源极）</text>
+</g>
+<g transform="translate(580 0)">
+<text x="290" y="54" font-size="31" text-anchor="middle" font-weight="bold">NMOS　2N7002</text>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="5" fill="none">
+<path d="M114 235H187V161M187 235V309M202 161V193M202 219V251M202 277V309" stroke="#732a28"/>
+<path d="M202 177H288V124M288 156H360V215" stroke="#34495e"/>
+<path d="M202 293H288V347M288 315H360V255M288 293V235H202" stroke="#008067"/>
+<path d="M255 221L226 235L255 249Z" stroke="#008067" fill="#008067"/>
+<path d="M340 255H380L360 215Z" stroke="#34495e" fill="white"/>
+<path d="M334 215H386" stroke-width="8" stroke="#dc5c0a"/>
+<path d="M404 215H426" stroke="#dc5c0a" stroke-width="2.5"/>
+</g>
+<g font-size="26" font-weight="bold">
+<text x="288" y="107" text-anchor="middle">D · 3 脚</text>
+<text x="288" y="384" text-anchor="middle" fill="#008067">S · 2 脚</text>
+<text x="98" y="244" text-anchor="end" fill="#732a28">G · 1</text>
+<text x="439" y="224" fill="#bd4c00">阴极</text>
+</g>
+<rect x="55" y="410" width="470" height="62" fill="#ecf4f6" rx="12"/>
+<text x="290" y="451" font-weight="bold" text-anchor="middle" font-size="26">体二极管横杠接 D（漏极）</text>
+</g>
+</svg>

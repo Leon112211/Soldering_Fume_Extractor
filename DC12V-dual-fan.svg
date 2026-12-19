@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="562" viewBox="0 0 1200 562" font-family="Microsoft YaHei, sans-serif" fill="#132e44">
+ <title>双风扇接口 · 同步调速</title>
+ <desc>风扇各自的红、黑、蓝线分别连接同名网络 12V、GND、FAN_PWM。两条黄线单独放置未连接标记。按功能示意，针脚编号待核实。</desc>
+ <rect width="1200" height="562" fill="#fff"/>
+ <path d="M44 33v40" stroke="#087760" stroke-width="8"/>
+ <text x="66" y="64" font-size="33" font-weight="700">双风扇接口 · 同步调速</text>
+ <text x="1155" y="63" text-anchor="end" fill="#486278" font-size="23">SNOWFAN　YY8038M12B × 2</text>
+ <path d="M40 96H1160M600 119V440" stroke="#c4d2dc" stroke-width="2"/>
+ <defs>
+  <g id="fan">
+   <rect x="310" y="182" width="218" height="251" rx="8" fill="#f5f8fb" stroke="#952f2b" stroke-width="3"/>
+   <path d="M240 218H330M240 278H330M240 338H330M240 398H330" stroke="#952f2b" stroke-width="4" fill="none"/>
+   <g stroke="#952f2b" stroke-width="3.5" fill="#fff">
+    <circle cx="338" cy="218" r="8"/><circle cx="338" cy="278" r="8"/><circle cx="338" cy="338" r="8"/><circle cx="338" cy="398" r="8"/>
+   </g>
+   <g fill="none" stroke="#087760" stroke-width="4">
+    <path d="M100 218H240M92 278H240M50 338H240"/>
+   </g>
+   <path d="M231 389L249 407M231 407L249 389" stroke="#197360" stroke-width="4"/>
+   <g font-size="24" fill="#115d96" font-weight="700">
+    <text x="156" y="210" text-anchor="end">12V</text>
+    <text x="156" y="270" text-anchor="end">GND</text>
+    <text x="193" y="330" text-anchor="end">FAN_PWM</text>
+   </g>
+   <text x="207" y="406" font-size="22" text-anchor="end" fill="#486278">不连接</text>
+   <g font-size="23">
+    <text x="361" y="226" fill="#af3028">红　电源正极</text>
+    <text x="361" y="286" fill="#202b36">黑　电源地</text>
+    <text x="361" y="346" fill="#115d96">蓝　调速输入</text>
+    <text x="361" y="406" fill="#946106">黄　测速输出</text>
+   </g>
+  </g>
+ </defs>
+ <use href="#fan" x="20"/><use href="#fan" x="590"/>
+ <g font-size="26" font-weight="700">
+  <text x="332" y="157">J1　风扇 1</text>
+  <text x="902" y="157">J2　风扇 2</text>
+ </g>
+ <rect x="40" y="468" width="1120" height="70" rx="8" fill="#ecf7f4"/>
+ <text x="600" y="512" text-anchor="middle" font-size="23" fill="#085c50">同名网络在原理图中相连。图中按线色和功能排列，实际针脚顺序以实物为准。</text>
+</svg>

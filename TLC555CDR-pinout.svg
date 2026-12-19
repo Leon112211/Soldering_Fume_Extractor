@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="700" viewBox="0 0 1260 700" font-family="Microsoft YaHei, sans-serif" font-size="26" fill="#132e44">
+ <title>U2 TLC555CDR 接线 · 12 V 四线风扇调速</title>
+ <desc>1 接地，2 和 6 接 TIM，3 接 PWM_DRV，4 和 8 接 12V，5 经 10 nF 接地，7 脚空置。C3 和 C4 并联于电源和地之间。</desc>
+ <defs>
+  <g id="ground" fill="none" stroke="#962921" stroke-width="4" stroke-linecap="round"><path d="M-21 0H21M-14 10H14M-6 20H6"/></g>
+  <g id="power"><path d="M-22 0H22" stroke="#962921" stroke-width="4"/><text y="-13" font-weight="700" fill="#13549a" text-anchor="middle">12V</text></g>
+  <g id="cap" stroke="#962921" stroke-width="4" fill="none"><path d="M0 -25V-7M-23 -7H23M-23 7H23M0 7V25"/></g>
+ </defs>
+ <rect width="1260" height="700" fill="white"/>
+ <path d="M42 30V71" stroke-width="8" stroke="#087760"/>
+ <text x="65" y="63" font-size="34" font-weight="700">U2　TLC555CDR 接线</text>
+ <text x="1215" y="62" text-anchor="end" font-size="23" fill="#496177">单路 PWM 控制双风扇　/　SOIC-8</text>
+ <path d="M38 94H1222M38 597H1222" stroke="#c6d6df" stroke-width="2"/>
+ <rect x="346" y="178" width="344" height="326" fill="#f8fafc" stroke="#962921" stroke-width="4"/>
+ <circle cx="368" cy="199" r="7" fill="none" stroke="#962921" stroke-width="4"/>
+ <text x="346" y="153" font-weight="700" fill="#13549a">U2</text>
+ <text x="346" y="549" font-weight="700" fill="#13549a">TLC555CDR</text>
+ <path d="M296 234H346M296 305H346M296 376H346M296 447H346M690 234H740M690 305H740M690 376H740M690 447H740" stroke="#962921" stroke-width="4"/>
+ <g font-size="29">
+  <text x="365" y="244">GND</text><text x="365" y="315">TRIG</text><text x="365" y="386">OUT</text><text x="365" y="457">RESET</text>
+  <g text-anchor="end">
+   <text x="669" y="244">VDD</text><text x="669" y="315">DISCH</text><text x="669" y="386">THRES</text><text x="669" y="457">CONT</text>
+  </g>
+ </g>
+ <g text-anchor="middle" font-size="24">
+  <text x="323" y="222">1</text><text x="323" y="293">2</text><text x="323" y="364">3</text><text x="323" y="435">4</text>
+  <text x="712" y="222">8</text><text x="712" y="293">7</text><text x="712" y="364">6</text><text x="712" y="435">5</text>
+ </g>
+ <g fill="none" stroke="#087760" stroke-width="4" stroke-linejoin="round">
+  <path d="M296 234H86V260M296 305H165M296 376H65M296 447H124V427"/>
+  <path d="M740 234H1145V311M820 234V179M981 234V311M740 376H883M740 447H820V474M820 524V551"/>
+  <path d="M981 361V414H1145V361M1063 414V458M729 294L751 316M729 316L751 294"/>
+ </g>
+ <use href="#ground" x="86" y="260"/><use href="#power" x="124" y="427"/>
+ <use href="#power" x="820" y="179"/><use href="#ground" x="820" y="551"/>
+ <use href="#cap" x="820" y="499"/><use href="#cap" x="981" y="336"/>
+ <path d="M1145 311V329M1122 329H1168M1122 350Q1145 337 1168 350M1145 344V361M1100 308h20M1110 298v20" stroke="#962921" stroke-width="4" fill="none"/>
+ <use href="#ground" x="1063" y="458"/>
+ <g fill="#087760"><circle cx="820" cy="234" r="6"/><circle cx="981" cy="234" r="6"/><circle cx="1063" cy="414" r="6"/></g>
+ <g fill="#13549a" font-weight="700">
+  <text x="166" y="292">TIM</text><text x="65" y="363">PWM_DRV</text><text x="803" y="363">TIM</text>
+ </g>
+ <g font-size="23" fill="#486278">
+  <text x="766" y="313">不连接</text><text x="875" y="500">C5　10 nF</text>
+  <text x="981" y="206" text-anchor="middle">C3　100 nF</text><text x="1145" y="206" text-anchor="middle">C4　1 µF</text>
+  <text x="1063" y="531" text-anchor="middle">电源去耦</text>
+ </g>
+ <text x="42" y="657" fill="#086d5c" font-size="24" font-weight="700">TIM</text>
+ <text x="106" y="657" font-size="23">接 RV1 滑臂与 C6 上端</text>
+ <text x="542" y="657" fill="#086d5c" font-size="24" font-weight="700">PWM_DRV</text>
+ <text x="691" y="657" font-size="23">分两路，接 R2 和 R3 的输入端</text>
+</svg>
