@@ -1,0 +1,12 @@
+Side -1 Y0 half width, Z, peak turn (deg), flank wall (mm) 89.2724 86.4 4.996 1.6836
+Side 1 Y0 half width, Z, peak turn (deg), flank wall (mm) 89.2724 86.4 4.996 1.6416
+Centre minimum width 178.54473891283797
+Restored roof symmetric difference vs original (mm3) 0.017677579613121157
+Bond surface mm2 299.99922 peak plane error mm 7.98e-05
+Bond surface mm2 300.0 peak plane error mm 3.76e-05
+Bond surface mm2 299.99922 peak plane error mm 7.98e-05
+Bond surface mm2 300.0 peak plane error mm 4.04e-05
+Under strip 305 normal probes mm 2.568312735528624 3.0334095097792906
+Vertical lead -1 minimum clearance at 25 positions 0.8037325043380079
+Vertical lead 1 minimum clearance at 25 positions 0.8003197605568815
+PASS

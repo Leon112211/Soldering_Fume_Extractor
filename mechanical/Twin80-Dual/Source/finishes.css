@@ -1,0 +1,24 @@
+#finishTitle{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+#finishName{color:var(--accent);font-size:12px}
+#finishes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+#finishes button{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:5px 3px;min-width:0;font-size:12px;border-radius:8px;background:#f0f4f5}
+#finishes span{display:grid;grid-template-columns:3fr 2fr 2fr 1.5fr 1.5fr;height:16px;border-radius:5px;overflow:hidden;outline:1px solid #1232;outline-offset:-1px}
+#finishes button[aria-pressed=true]{color:white;background:var(--accent)}
+#finishes button.try{box-shadow:inset 0 0 0 1.5px var(--accent)}
+#padPalette{grid-template-columns:54px repeat(3,minmax(0,1fr));gap:4px;margin:2px 0}
+#padPalette button.color{gap:6px;background:#f0f4f5;color:var(--ink)}
+#padPalette button.color i{width:17px;height:17px}
+#padPalette button.color[aria-pressed=true]{background:#def2ee;color:#00574c;box-shadow:inset 0 0 0 1px #008776}
+#padPalette button.color.try{background:#def2ee}
+#padPalette [data-slot]{font-weight:650;gap:4px}
+#padPalette [data-slot] i{width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 1px #9aabb5}
+@media(max-width:360px){
+ #finishes{gap:3px}#finishes button{font-size:11px;padding-inline:2px}
+ #padPalette{grid-template-columns:48px repeat(3,minmax(0,1fr))}
+ #padPalette button.color{gap:5px}
+}
+@media(max-height:460px){
+ #quickImage{max-height:66px}#quickCard{padding-block:2px;margin:0}
+ #panel{padding-top:6px}#panel h2{margin-bottom:3px}
+ #quickInfo{gap:0}
+}

@@ -1,0 +1,71 @@
+PAD-003 / PAD-002 20 folded / short / long PASS
+PAD-003 / PAD-002 30 folded / short / long PASS
+20 Desktop-A.glb mesh and 3 rims OK
+20 Duct-75-A.glb mesh and 3 rims OK
+20 Duct-80-A.glb mesh and 3 rims OK
+20 Duct-100-A.glb mesh and 3 rims OK
+20 Duct-125-A.glb mesh and 3 rims OK
+20 Desktop-A.glb mesh and 3 rims OK
+30 Desktop-A.glb mesh and 3 rims OK
+30 Duct-75-A.glb mesh and 3 rims OK
+30 Duct-80-A.glb mesh and 3 rims OK
+30 Duct-100-A.glb mesh and 3 rims OK
+30 Duct-125-A.glb mesh and 3 rims OK
+30 Desktop-A.glb mesh and 3 rims OK
+Preview 20 mm / 8 mm defaults OK
+Filter 20 mm / 8 mm defaults OK
+ThreeSides 20 mm / 8 mm defaults OK
+SideEVA 20 mm / 8 mm defaults OK
+PASS: 2 thicknesses, 3 rim widths, 10 assemblies, 6 explodes, 4 sizes
+
+Offline renderer WebGL 2
+Preview 20 three colors and 12 pads isolated, hover, commit and poses PASS
+Preview 30 three colors and 12 pads isolated, hover, commit and poses PASS
+Pads 20 three colors and 12 pads isolated, hover, commit and poses PASS
+Pads 30 three colors and 12 pads isolated, hover, commit and poses PASS
+Legacy settings, saved colors, restore, related viewers PASS
+Touch 320 568 layout and tap PASS
+Touch 390 844 layout and tap PASS
+Touch 844 390 layout and tap PASS
+PASS
+
+912 1297 mouse 5 presets, 5 materials, old defaults, edits, persistence, pose and dimensions PASS
+320 568 touch 5 presets, 5 materials, old defaults, edits, persistence, pose and dimensions PASS
+390 844 touch 5 presets, 5 materials, old defaults, edits, persistence, pose and dimensions PASS
+844 390 touch 5 presets, 5 materials, old defaults, edits, persistence, pose and dimensions PASS
+PASS
+
+20 125 Right PASS
+20 100 Right PASS
+20 80 Right PASS
+20 75 Right PASS
+20 125 Up PASS
+20 100 Up PASS
+20 80 Up PASS
+20 75 Up PASS
+20 125 Rear PASS
+20 100 Rear PASS
+20 80 Rear PASS
+20 75 Rear PASS
+30 125 Right PASS
+30 100 Right PASS
+30 80 Right PASS
+30 75 Right PASS
+30 125 Up PASS
+30 100 Up PASS
+30 80 Up PASS
+30 75 Up PASS
+30 125 Rear PASS
+30 100 Rear PASS
+30 80 Rear PASS
+30 75 Rear PASS
+
+Inside and updated sections, both thicknesses, controls and layout
+20 912 1297 PASS
+30 912 1297 PASS
+20 1120 710 PASS
+30 1120 710 PASS
+20 320 568 PASS
+30 320 568 PASS
+20 844 390 PASS
+30 844 390 PASS

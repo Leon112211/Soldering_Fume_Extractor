@@ -1,0 +1,563 @@
+{
+  "index_base": 0,
+  "mesh_units": "m",
+  "pivot_units": "mm",
+  "axes": "X right, Y up, Z front. Vertices already in assembly space, folded. No parent transforms.",
+  "sources": {
+    "Twin80-IntegratedRear.glb": "c609d1dbd2f9be1aa24452e5b49478b499bdef6aaeac8e5725a1551e124d4d2d",
+    "fold.py": "4b27c23c64620e7b1ccc4837b893c4679d1fc9326a2370220809f6c078ce51b6",
+    "Twin80-StandardPads.glb": "ac81d5e0daa978d61bff77d30dfebfe7bbf64c4be09a077c17a3d9ca3f2d2d99",
+    "StandardPads-only.glb": "421ee6534766d74af52a584085386cca17cf3cb70d9eac8d4f9e4d8bca477ebc",
+    "Twin80-WireFit112x29.glb": "f8e5d05ed369d26833c663297b44da3a016c68c1384cc570ee2f5eea9188aa36"
+  },
+  "pose": "Use Rx(sign_about_X * driver_angle) around pivot_mm. Fixed = 0. Convert degrees to radians. Do not accumulate transforms.",
+  "slider": "[-105,105] degrees. short=max(-value,0), long=max(value,0).",
+  "node_map": "CleanFront IntegratedRear old == new for all 143 nodes. Replace only 67..70.",
+  "max_original_vs_fold_mm": 7.987022399902344e-06,
+  "feet": [
+    {
+      "name": "左后 · 收起脚垫",
+      "group": "footheel",
+      "corner": "左后",
+      "original_wirefit": 74,
+      "old": 67,
+      "new": 67,
+      "patch": 0,
+      "replaced": true,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "fixed",
+      "sign_about_X": 0
+    },
+    {
+      "name": "左前 · 收起脚垫",
+      "group": "footheel",
+      "corner": "左前",
+      "original_wirefit": 75,
+      "old": 68,
+      "new": 68,
+      "patch": 1,
+      "replaced": true,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "fixed",
+      "sign_about_X": 0
+    },
+    {
+      "name": "右后 · 收起脚垫",
+      "group": "footheel",
+      "corner": "右后",
+      "original_wirefit": 76,
+      "old": 69,
+      "new": 69,
+      "patch": 2,
+      "replaced": true,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "fixed",
+      "sign_about_X": 0
+    },
+    {
+      "name": "右前 · 收起脚垫",
+      "group": "footheel",
+      "corner": "右前",
+      "original_wirefit": 77,
+      "old": 70,
+      "new": 70,
+      "patch": 3,
+      "replaced": true,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "fixed",
+      "sign_about_X": 0
+    },
+    {
+      "name": "左后 · M4 × 40",
+      "group": "footbolt",
+      "corner": "左后",
+      "original_wirefit": 78,
+      "old": 71,
+      "new": 71,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "long",
+      "sign_about_X": 1
+    },
+    {
+      "name": "左前 · M4 × 40",
+      "group": "footbolt",
+      "corner": "左前",
+      "original_wirefit": 79,
+      "old": 72,
+      "new": 72,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "long",
+      "sign_about_X": -1
+    },
+    {
+      "name": "右后 · M4 × 40",
+      "group": "footbolt",
+      "corner": "右后",
+      "original_wirefit": 80,
+      "old": 73,
+      "new": 73,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "long",
+      "sign_about_X": 1
+    },
+    {
+      "name": "右前 · M4 × 40",
+      "group": "footbolt",
+      "corner": "右前",
+      "original_wirefit": 81,
+      "old": 74,
+      "new": 74,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "long",
+      "sign_about_X": -1
+    },
+    {
+      "name": "左后 · 六角螺母",
+      "group": "footnut",
+      "corner": "左后",
+      "original_wirefit": 82,
+      "old": 75,
+      "new": 75,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "long",
+      "sign_about_X": 1
+    },
+    {
+      "name": "左前 · 六角螺母",
+      "group": "footnut",
+      "corner": "左前",
+      "original_wirefit": 83,
+      "old": 76,
+      "new": 76,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "long",
+      "sign_about_X": -1
+    },
+    {
+      "name": "右后 · 六角螺母",
+      "group": "footnut",
+      "corner": "右后",
+      "original_wirefit": 84,
+      "old": 77,
+      "new": 77,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "long",
+      "sign_about_X": 1
+    },
+    {
+      "name": "右前 · 六角螺母",
+      "group": "footnut",
+      "corner": "右前",
+      "original_wirefit": 85,
+      "old": 78,
+      "new": 78,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "long",
+      "sign_about_X": -1
+    },
+    {
+      "name": "左后 · 隔片",
+      "group": "footshims",
+      "corner": "左后",
+      "original_wirefit": 86,
+      "old": 79,
+      "new": 79,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "fixed",
+      "sign_about_X": 0
+    },
+    {
+      "name": "左前 · 隔片",
+      "group": "footshims",
+      "corner": "左前",
+      "original_wirefit": 87,
+      "old": 80,
+      "new": 80,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "fixed",
+      "sign_about_X": 0
+    },
+    {
+      "name": "右后 · 隔片",
+      "group": "footshims",
+      "corner": "右后",
+      "original_wirefit": 88,
+      "old": 81,
+      "new": 81,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "fixed",
+      "sign_about_X": 0
+    },
+    {
+      "name": "右前 · 隔片",
+      "group": "footshims",
+      "corner": "右前",
+      "original_wirefit": 89,
+      "old": 82,
+      "new": 82,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "fixed",
+      "sign_about_X": 0
+    },
+    {
+      "name": "左后 · 长脚",
+      "group": "footlong",
+      "corner": "左后",
+      "original_wirefit": 90,
+      "old": 83,
+      "new": 83,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "long",
+      "sign_about_X": 1
+    },
+    {
+      "name": "左前 · 长脚",
+      "group": "footlong",
+      "corner": "左前",
+      "original_wirefit": 91,
+      "old": 84,
+      "new": 84,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "long",
+      "sign_about_X": -1
+    },
+    {
+      "name": "右后 · 长脚",
+      "group": "footlong",
+      "corner": "右后",
+      "original_wirefit": 92,
+      "old": 85,
+      "new": 85,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "long",
+      "sign_about_X": 1
+    },
+    {
+      "name": "右前 · 长脚",
+      "group": "footlong",
+      "corner": "右前",
+      "original_wirefit": 93,
+      "old": 86,
+      "new": 86,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "long",
+      "sign_about_X": -1
+    },
+    {
+      "name": "左后 · 短脚",
+      "group": "footshort",
+      "corner": "左后",
+      "original_wirefit": 94,
+      "old": 87,
+      "new": 87,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "short",
+      "sign_about_X": 1
+    },
+    {
+      "name": "左前 · 短脚",
+      "group": "footshort",
+      "corner": "左前",
+      "original_wirefit": 95,
+      "old": 88,
+      "new": 88,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "short",
+      "sign_about_X": -1
+    },
+    {
+      "name": "右后 · 短脚",
+      "group": "footshort",
+      "corner": "右后",
+      "original_wirefit": 96,
+      "old": 89,
+      "new": 89,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "short",
+      "sign_about_X": 1
+    },
+    {
+      "name": "右前 · 短脚",
+      "group": "footshort",
+      "corner": "右前",
+      "original_wirefit": 97,
+      "old": 90,
+      "new": 90,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "short",
+      "sign_about_X": -1
+    },
+    {
+      "name": "左后 · 长脚垫",
+      "group": "footpadL",
+      "corner": "左后",
+      "original_wirefit": 98,
+      "old": 91,
+      "new": 91,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "long",
+      "sign_about_X": 1
+    },
+    {
+      "name": "左前 · 长脚垫",
+      "group": "footpadL",
+      "corner": "左前",
+      "original_wirefit": 99,
+      "old": 92,
+      "new": 92,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "long",
+      "sign_about_X": -1
+    },
+    {
+      "name": "右后 · 长脚垫",
+      "group": "footpadL",
+      "corner": "右后",
+      "original_wirefit": 100,
+      "old": 93,
+      "new": 93,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "long",
+      "sign_about_X": 1
+    },
+    {
+      "name": "右前 · 长脚垫",
+      "group": "footpadL",
+      "corner": "右前",
+      "original_wirefit": 101,
+      "old": 94,
+      "new": 94,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "long",
+      "sign_about_X": -1
+    },
+    {
+      "name": "左后 · 短脚垫",
+      "group": "footpadS",
+      "corner": "左后",
+      "original_wirefit": 102,
+      "old": 95,
+      "new": 95,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "short",
+      "sign_about_X": 1
+    },
+    {
+      "name": "左前 · 短脚垫",
+      "group": "footpadS",
+      "corner": "左前",
+      "original_wirefit": 103,
+      "old": 96,
+      "new": 96,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        -65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "short",
+      "sign_about_X": -1
+    },
+    {
+      "name": "右后 · 短脚垫",
+      "group": "footpadS",
+      "corner": "右后",
+      "original_wirefit": 104,
+      "old": 97,
+      "new": 97,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        -19.5
+      ],
+      "driver": "short",
+      "sign_about_X": 1
+    },
+    {
+      "name": "右前 · 短脚垫",
+      "group": "footpadS",
+      "corner": "右前",
+      "original_wirefit": 105,
+      "old": 98,
+      "new": 98,
+      "patch": null,
+      "replaced": false,
+      "pivot_mm": [
+        65.0,
+        -57.05,
+        79.5
+      ],
+      "driver": "short",
+      "sign_about_X": -1
+    }
+  ]
+}

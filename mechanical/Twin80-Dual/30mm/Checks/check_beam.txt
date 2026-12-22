@@ -1,0 +1,24 @@
+01 height 63.4, planar contact 1952.709 mm2. 03 five lands, corner underside 4.50, rail 5.80, post clearance 0.30.
+01 height 63.4, planar contact 1952.709 mm2. 03 five lands, corner underside 4.50, rail 5.80, post clearance 0.30.
+Lift 0..100 mm, 16 positions clear. Magnet face gap 0.5
+GLB/Desktop-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Duct-100-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Duct-125-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Duct-75-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Duct-80-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Right/Duct-100-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Right/Duct-125-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Right/Duct-75-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Right/Duct-80-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Up/Duct-100-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Up/Duct-125-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Up/Duct-75-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+GLB/Up/Duct-80-A.glb 0.30 rear clearance, full lift sweep clear, 10 removal poses, vents clear
+DC gap to bar and complete lid 2.9269999999999996 1.9269999999999996
+1 fan gap to conservative corner and rail sweep 15.78179330747935 to complete lid 10.25
+1 plug gap to conservative corner and rail sweep 11.318679251573482 to complete lid 7.600000000000001
+1 H4 gap to conservative corner and rail sweep 56.4734197828454 to complete lid 4.900070849685639
+0 fan gap to conservative corner and rail sweep 28.072495435924466 to complete lid 10.25
+0 plug gap to conservative corner and rail sweep 23.797321277824526 to complete lid 7.600000000000001
+0 H4 gap to conservative corner and rail sweep 56.474208104400475 to complete lid 4.904384143097165
+DC plug and PCB envelope passed.

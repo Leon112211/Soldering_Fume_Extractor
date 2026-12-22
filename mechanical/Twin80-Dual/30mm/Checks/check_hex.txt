@@ -1,0 +1,15 @@
+Desktop-A.glb 212 4 Ø3 x 30 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Desktop-A.glb 13 4 Ø3 x 50 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Desktop-A.glb 18 4 Ø3 x 50 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-100-A.glb 212 4 Ø3 x 30 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-100-A.glb 13 4 Ø3 x 50 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-100-A.glb 18 4 Ø3 x 50 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-125-A.glb 212 4 Ø3 x 30 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-125-A.glb 13 4 Ø3 x 50 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-125-A.glb 18 4 Ø3 x 50 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-75-A.glb 212 4 Ø3 x 30 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-75-A.glb 13 4 Ø3 x 50 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-75-A.glb 18 4 Ø3 x 50 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-80-A.glb 212 4 Ø3 x 30 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-80-A.glb 13 4 Ø3 x 50 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative
+Duct-80-A.glb 18 4 Ø3 x 50 head Ø5.2 x 3 mm, hex AF2.5 mm depth 1.5 mm illustrative

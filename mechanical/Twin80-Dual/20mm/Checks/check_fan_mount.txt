@@ -1,0 +1,22 @@
+Single solid, 8 pilots Ø3.0 depth 11.2, floor 1.8
+Both pilot rows and cropped fan seat checked
+Single solid, 8 pilots Ø3.0 depth 11.2, floor 1.8
+rotor envelope to hardware 13 12.756686567017454
+rotor envelope to hardware 18 12.756686567017454
+Desktop-A.glb M3 flat 304 ID3.5 OD8 T0.8, penetration 9.7, tip gap 1.5, head gap ≥7.699, Ø4 bit, 15 mm reach beyond Ø10 holder after removing plate [2.950000762939453, 6.0]
+Single solid, 8 pilots Ø3.0 depth 11.2, floor 1.8
+rotor envelope to hardware 13 12.756686567017454
+rotor envelope to hardware 18 12.756686567017454
+Duct-100-A.glb M3 flat 304 ID3.5 OD8 T0.8, penetration 9.7, tip gap 1.5, head gap ≥7.699, Ø4 bit, 15 mm reach beyond Ø10 holder after removing plate [2.950000762939453, 6.0]
+Single solid, 8 pilots Ø3.0 depth 11.2, floor 1.8
+rotor envelope to hardware 13 12.756686567017454
+rotor envelope to hardware 18 12.756686567017454
+Duct-125-A.glb M3 flat 304 ID3.5 OD8 T0.8, penetration 9.7, tip gap 1.5, head gap ≥7.699, Ø4 bit, 15 mm reach beyond Ø10 holder after removing plate [2.950000762939453, 6.0]
+Single solid, 8 pilots Ø3.0 depth 11.2, floor 1.8
+rotor envelope to hardware 13 12.756686567017454
+rotor envelope to hardware 18 12.756686567017454
+Duct-75-A.glb M3 flat 304 ID3.5 OD8 T0.8, penetration 9.7, tip gap 1.5, head gap ≥7.699, Ø4 bit, 15 mm reach beyond Ø10 holder after removing plate [2.950000762939453, 6.0]
+Single solid, 8 pilots Ø3.0 depth 11.2, floor 1.8
+rotor envelope to hardware 13 12.756686567017454
+rotor envelope to hardware 18 12.756686567017454
+Duct-80-A.glb M3 flat 304 ID3.5 OD8 T0.8, penetration 9.7, tip gap 1.5, head gap ≥7.699, Ø4 bit, 15 mm reach beyond Ø10 holder after removing plate [2.950000762939453, 6.0]

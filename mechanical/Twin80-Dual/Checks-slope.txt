@@ -1,0 +1,60 @@
+23 single watertight meshes. Only 01 changed.
+T 20
+1 096b605150d2946f26a29e26bd37037c3e7fac70e1cb3a5cdbe9fd421de54585 16958
+2 b2dc2a5433905c1d0294fe43cab24748f225ddc000ff521b732fea8ac734f016 30032
+6 132cd135a4074e5e3d0231db1de6c0aabf90ee320090fad828e7eb3ee7d80bfb 20192
+10 95b583ceb665feb749cb2ad1928be57acc5d61a97e82fd39f79a67d077d40c62 3686
+bed 1952.7088399049971 old horizontal 171.75 shape [array([[101. ,  31.5],
+       [101. ,   0.5],
+       [107.5,   0.5],
+       [107.5,  23. ],
+       [104. ,  23. ],
+       [104. ,  31.5]])]
+01 slope single No error 1 loss 0.0 added 513.5624999999999 bounds (101.0, 21.0, 0.5, 107.5, 27.5, 31.5)
+bed 1952.7088399049971 new horizontal 0.0
+0.20 mm layers pass 1:1 local growth test at the shoulder
+static pass new 02 gap 21.0 06 gap 0.0 06 body +Y.2 0.20000000000000284 EVA 1.25
+gaps [(0, 25.25495), (3, 3.16228), (4, 11.92435), (7, 0.0), (9, 100.0), (14, 16.96828), (22, 8.8012), (20, 8.50874), (99, 33.00803), (210, 34.8134), (212, 25.3206), (213, 3.01496)]
+seal magnetic gap 0.75
+wires 35.70543551057738
+mag seating 8.50770353829198 0.0 [102.0, 103.25]
+assembly sweep ok; alignment bore, screwdriver gap 10.200000000000003 28.921679265519657
+06 push 0.001 penetration volume 1.5500000000272467e-05
+screw [11.5, 44.5]
+rotating handle gap 6.654248162308242
+motion samples 232
+tray (1.0, 0)
+others (3.0, 0.5)
+EVA relaxation min 1.25
+GLB passed 13 only node 61 changed, same bounds
+23 single watertight meshes. Only 01 changed.
+T 30
+1 94e53648cbdbe74d21e4ceb073bb2f7ddc24fa9a77d6ba0d9fb2504bd601063e 17220
+2 1370d04df1d4670d4f32261e9c5ebe36f834bdaf3cc7bf44a0ea289543898eec 30032
+6 d5486dfe3699955ca0a20889dfae1b0ba8b13235ecf606634f3672eabd0bb37e 20322
+10 3d319d2239a05408f03dba06ad529a7a42c6290b40ee2e16df2c8e684046403e 4592
+bed 1952.7088399049971 old horizontal 139.8324883270252 shape [array([[101.        ,  26.95000076],
+       [101.        ,   0.5       ],
+       [107.5       ,   0.5       ],
+       [107.5       ,  19.25      ],
+       [105.25      ,  19.25      ],
+       [105.25      ,  18.        ],
+       [103.59999847,  18.        ],
+       [103.59999847,  26.95000076]])]
+01 slope single No error 1 loss 0.0 added 403.10252312470965 bounds (101.0, 21.0, 0.5, 107.5, 27.5, 26.950000762939453)
+bed 1952.7088399049971 new horizontal 0.0
+0.20 mm layers pass 1:1 local growth test at the shoulder
+static pass new 02 gap 21.0 06 gap 0.0 06 body +Y.2 0.20000000000000284 EVA 0.2999992370605469
+gaps [(0, 34.92907), (3, 2.73907), (4, 12.19871), (7, 0.0), (9, 100.0), (14, 16.96828), (22, 8.8012), (20, 8.50874), (99, 33.00803), (210, 34.8134), (212, 25.3206), (213, 2.56759)]
+seal magnetic gap 0.75
+wires 35.70543551057738
+mag seating 8.50770353829198 0.0 [102.0, 103.25]
+assembly sweep ok; alignment bore, screwdriver gap 10.200000000000003 28.921679265519657
+06 push 0.001 penetration volume 1.3225000381148785e-05
+screw [11.5, 44.5]
+rotating handle gap 10.683416524775724
+motion samples 232
+tray (0.2999992370605469, 0)
+others (2.549999237060547, 0.5)
+EVA relaxation min 0.2999992370605469
+GLB passed 13 only node 61 changed, same bounds

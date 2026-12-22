@@ -1,0 +1,29 @@
+T 20 STL vs GLB peak 7.6293945e-06
+224 (86.0, 0.0, -32.0, 111.0, 45.0, -22.0)
+234 (84.0, 0.0, -34.0, 111.0, 45.0, -10.0)
+220 (82.0, 52.0, 79.0, 99.0, 61.25, 87.0)
+T 30 STL vs GLB peak 7.6293945e-06
+224 (86.0, 0.0, -32.0, 111.0, 45.0, -22.0)
+234 (84.0, 0.0, -34.0, 111.0, 45.0, -10.0)
+220 (82.0, 52.0, 79.0, 99.0, 61.25, 87.0)
+{20: {'61': ['c1069dab89d0e389f98140158febfde23165cf40e0b2a2a4885cdb23efccb1dc', '1101481417fa91962e43c07e3c091786953d35f1b7c6c53eb39294b635a6260b'], '62': ['698df235f38d10f4d6c86265736fafce6816a5eef83b7bbf9e5a517b16ad2ac4', 'eb040aaa5b6862072f10b5f97b8d80ed83af0c291d43a0bc7c8754212120b317'], '224': ['3923d7b89be8bccbd734a52e588032654d9bbd748bbb5a3797c704367799b5f0', '2c55395003502170e8b409fca8ed46af2787ebe0f06200d40f786fb26936b04b'], '234': ['a6d0dc7dc7f7c39f52b7d663c3b4df497ce574c87ed633d9d8b6b1e3f2fab088', 'af1a1a14b9c8cf3649c768b7782e350f4750215be734b024fb33adae2c8acb85'], '220': ['a67e8872e2213ce0986acb19a406e5aeb833a17e981ef2c21fc5aa8524e83955', '17d3ee80a6b1259795042cf7a59025a452553b2cc1e4a2dba73ce5368cb60a28']}, 30: {'61': ['ee5072238dc871d152bf1e76884ee1028327a2902b711bdc10fb6f5ef4b19563', '521452fad0d34203032159845583361e4db0a0884d2be9402d89a4012a9452d7'], '62': ['4945e95ec374fc14ff4beca4cec8bca57d454a230db0cbaf8e4f17cce886bc0c', '35cad30cc9cd022063e438784952aae1dacfc70db68f4b5cb86c7cf73f27a9d6'], '224': ['3923d7b89be8bccbd734a52e588032654d9bbd748bbb5a3797c704367799b5f0', '7cfecb6c77dd10a2275d32cb12d1de2196b2950e7f9b93a960b476c9e52bd421'], '234': ['a6d0dc7dc7f7c39f52b7d663c3b4df497ce574c87ed633d9d8b6b1e3f2fab088', 'af1a1a14b9c8cf3649c768b7782e350f4750215be734b024fb33adae2c8acb85'], '220': ['6b27073abbf32603470b744369fa26832193852718add574ec482107de1ff19e', '8a7cde92b96feacaaa134e67d4794c53968b42d5dc465d099b507db351019de8']}}
+A10.html 20 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+A10.html 30 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+Exhaust.html 20 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+Exhaust.html 30 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+Filter.html 20 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+Filter.html 30 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+Lower.html 20 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+Lower.html 30 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+Pads.html 20 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+Pads.html 30 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+20 inside and both side views: original full node 61
+20 lower overview and both walls: full node 62
+Preview.html 20 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+30 inside and both side views: original full node 61
+30 lower overview and both walls: full node 62
+Preview.html 30 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+SideEVA.html 20 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+SideEVA.html 30 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+ThreeSides.html 20 61,62,224,234,220 mesh and index SHA match GLB and independent crops
+ThreeSides.html 30 61,62,224,234,220 mesh and index SHA match GLB and independent crops

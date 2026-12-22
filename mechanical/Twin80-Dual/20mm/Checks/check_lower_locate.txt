@@ -1,0 +1,10 @@
+STL 0 -87 67.5 engagement 3.65 radial gap 0.39946 skin >= 2.25
+STL 0 87 67.5 engagement 3.65 radial gap 0.39946 skin >= 2.25
+STL 7 -87 21.5 engagement 1.75 radial gap 0.39951 skin >= 1.25
+STL 7 87 21.5 engagement 1.75 radial gap 0.39951 skin >= 1.25
+STL vertical lift against lower case 0–55 mm, 101 poses per part
+GLB 0 -87 67.5 engagement 3.65 radial gap 0.39944 skin >= 2.25
+GLB 0 87 67.5 engagement 3.65 radial gap 0.39944 skin >= 2.25
+GLB 7 -87 21.5 engagement 1.75 radial gap 0.39943 skin >= 1.25
+GLB 7 87 21.5 engagement 1.75 radial gap 0.39943 skin >= 1.25
+GLB vertical lift against lower case 0–55 mm, 101 poses per part

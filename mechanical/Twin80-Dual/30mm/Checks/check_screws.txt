@@ -1,0 +1,66 @@
+NEW DESIGN CHECK | mm, mm³ | numerical tolerances only
+Parts/Rear/01-upper.stl sha256=94e53648cbdbe74d tris=17220 solid=1 V=258890.3240
+Parts/Rear/01-lower.stl sha256=1370d04df1d4670d tris=30032 solid=1 V=243739.2351
+Inlet/Inlet-D.stl sha256=b3fc8893cb9a7dc2 tris=26798 solid=1 V=78410.4491
+GLB/Desktop-A.glb sha256=21e7c001b6c4de21 (mates only)
+Foot X clearance to access cylinder with ±0.08 play 5.5200
+(-99,+84)
+  pilot depth 11.5000, height 52.8000, uninterrupted stock 44.3000
+  Y=0 OD 12.0000 XZ=(-100.0000,84.0000) outward 1.0000 fit error 0.00006
+  Y=52.8 OD 12.0000 XZ=(-100.0000,84.0000) outward 1.0000 fit error 0.00006
+  Y=0 pilot Ø3.0000 XZ=(-99.0000,84.0000)
+  Y=11.5 pilot Ø3.0000 XZ=(-99.0000,84.0000)
+  wall web Y[0.05,52.75] Z width 9.000..9.000, missing core 0.000000 mm³
+  lower mid-web Y boundaries [-52.25, 0.0]
+  wall web Y[-43.00,-0.05] Z width 3.000..3.000, missing core 0.000000 mm³
+  Y −55/−20 access Ø6.8000/6.8000, flat seat Ø6.8000→3.5000, through Ø3.5000
+  Ø4 driver minimum gap 1.38362 mm, overlap 0.000000, Ø6 withdrawal overlap 0.000000 mm³
+  upper boss to inlet minimum 1.07384 mm
+  lower boss to inlet minimum 1.08598 mm
+(+99,+84)
+  pilot depth 11.5000, height 52.8000, uninterrupted stock 44.3000
+  Y=0 OD 12.0000 XZ=(100.0000,84.0000) outward 1.0000 fit error 0.00006
+  Y=52.8 OD 12.0000 XZ=(100.0000,84.0000) outward 1.0000 fit error 0.00006
+  Y=0 pilot Ø3.0000 XZ=(99.0000,84.0000)
+  Y=11.5 pilot Ø3.0000 XZ=(99.0000,84.0000)
+  wall web Y[0.05,52.75] Z width 9.000..9.000, missing core 0.000000 mm³
+  lower mid-web Y boundaries [-52.25, 0.0]
+  wall web Y[-43.00,-0.05] Z width 3.000..3.000, missing core 0.000000 mm³
+  Y −55/−20 access Ø6.8000/6.8000, flat seat Ø6.8000→3.5000, through Ø3.5000
+  Ø4 driver minimum gap 1.38362 mm, overlap 0.000000, Ø6 withdrawal overlap 0.000000 mm³
+  upper boss to inlet minimum 1.07384 mm
+  lower boss to inlet minimum 1.08598 mm
+(-95,-22)
+  pilot depth 11.5000, height 42.0000, uninterrupted stock 33.0000
+  Y=0 OD 12.0000 XZ=(-95.0000,-22.0000) outward 0.0000 fit error 0.00006
+  Y=42 OD 12.0000 XZ=(-95.0000,-22.0000) outward 0.0000 fit error 0.00006
+  Y=0 pilot Ø3.0000 XZ=(-95.0000,-22.0000)
+  Y=11.5 pilot Ø3.0000 XZ=(-95.0000,-22.0000)
+  wall web Y[0.05,41.95] Z width 9.000..9.000, missing core 0.000000 mm³
+  lower mid-web Y boundaries [-54.25, 0.0]
+  wall web Y[-43.00,-0.05] Z width 3.000..3.000, missing core 0.000000 mm³
+  Y −55/−20 access Ø6.8000/6.8000, flat seat Ø6.8000→3.5000, through Ø3.5000
+  Ø4 driver minimum gap 1.38362 mm, overlap 0.000000, Ø6 withdrawal overlap 0.000000 mm³
+  upper boss to fans minimum 4.84999 mm
+  lower boss to fans minimum 5.84999 mm
+(+95,-22)
+  pilot depth 11.5000, height 42.0000, uninterrupted stock 33.0000
+  Y=0 OD 12.0000 XZ=(95.0000,-22.0000) outward 0.0000 fit error 0.00006
+  Y=42 OD 12.0000 XZ=(95.0000,-22.0000) outward 0.0000 fit error 0.00006
+  Y=0 pilot Ø3.0000 XZ=(95.0000,-22.0000)
+  Y=11.5 pilot Ø3.0000 XZ=(95.0000,-22.0000)
+  wall web Y[0.05,41.95] Z width 9.000..9.000, missing core 0.000000 mm³
+  lower mid-web Y boundaries [-54.25, 0.0]
+  wall web Y[-43.00,-0.05] Z width 3.000..3.000, missing core 0.000000 mm³
+  Y −55/−20 access Ø6.8000/6.8000, flat seat Ø6.8000→3.5000, through Ø3.5000
+  Ø4 driver minimum gap 1.38362 mm, overlap 0.000000, Ø6 withdrawal overlap 0.000000 mm³
+  upper boss to fans minimum 4.84999 mm
+  lower boss to fans minimum 5.84999 mm
+Upper/lower overlap 0.0000000 mm³
+upper vs 103 mates, unchanged screw overlaps [6.07131 6.07128 6.07133 6.0713 ], max other 0.000000 mm³ (风扇 304 不锈钢平垫圈 Ø3.5 × Ø8 × 0.8)
+lower vs 103 mates, unchanged footpin overlaps [0.44964 0.44961 0.44964 0.44961], max other 0.000000 mm³ (风扇 304 不锈钢平垫圈 Ø3.5 × Ø8 × 0.8)
+Bolt (-95.00,-22.00) tip Y=10.000 bottom gap=1.500 lower=0.000000 upper=0.000000 outside Ø3.02 thread envelope=0.000000 mm³
+Bolt (-99.00,84.00) tip Y=10.000 bottom gap=1.500 lower=0.000000 upper=0.000000 outside Ø3.02 thread envelope=0.000000 mm³
+Bolt (95.00,-22.00) tip Y=10.000 bottom gap=1.500 lower=0.000000 upper=0.000000 outside Ø3.02 thread envelope=0.000000 mm³
+Bolt (99.00,84.00) tip Y=10.000 bottom gap=1.500 lower=0.000000 upper=0.000000 outside Ø3.02 thread envelope=0.000000 mm³
+PASS (0 failures) new design

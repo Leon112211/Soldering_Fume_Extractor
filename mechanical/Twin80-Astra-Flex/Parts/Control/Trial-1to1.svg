@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="148mm" viewBox="0 0 210 148">
+<title>Twin80 112 × 29 面板试孔样纸 · 1:1</title>
+<defs>
+<g id="b" fill="#fff" stroke="#233448" stroke-width=".22"><circle r="8.1"/><circle r="8.9" fill="none" stroke="#729482" stroke-dasharray=".75 .65"/><path d="M-2 0H2 M0 -2V2" stroke-width=".15"/></g>
+<g id="tick" stroke="#136c65" stroke-width=".23"><path d="M-1 1L1 -1"/></g>
+</defs>
+<rect width="210" height="148" fill="#fff"/>
+<g font-family="Helvetica Neue, PingFang SC, Microsoft YaHei, sans-serif" fill="#192f42">
+<text x="13" y="16" font-size="5" font-weight="bold">TWIN80　112 × 29 面板试孔样纸</text>
+<text x="197" y="16" text-anchor="end" font-size="3.3">正面　/　1∶1　/　mm</text>
+<path d="M13 21 H197" stroke="#bdccce" stroke-width=".22"/>
+<g transform="translate(105 72)">
+<rect x="-56" y="-14.5" width="112" height="29" rx="6" fill="none" stroke-width=".27" stroke="#233448"/>
+<use href="#b" x="-40.5"/><use href="#b" x="-14.5"/><use href="#b" x="11.5"/>
+<circle cx="41.5" r="3.6" fill="none" stroke="#233448" stroke-width=".22"/>
+<circle cx="41.5" r="7.5" stroke="#729482" stroke-dasharray=".75 .65" stroke-width=".22" fill="none"/>
+<path d="M39.5 0H43.5 M41.5 -2V2" stroke="#233448" stroke-width=".15"/>
+<g stroke="#136c65" stroke-width=".16" fill="none">
+<path d="M-56 -11V-29 M56 -11V-29 M-56 -26H56 M52 -14.5H69 M52 14.5H69 M66 -14.5V14.5"/>
+<path d="M-40.5 17V28 M-14.5 17V28 M11.5 17V28 M41.5 17V28 M-40.5 25 H41.5"/>
+</g>
+<use href="#tick" x="-56" y="-26"/><use href="#tick" x="56" y="-26"/>
+<use href="#tick" x="66" y="-14.5"/><use href="#tick" x="66" y="14.5"/>
+<use href="#tick" x="-40.5" y="25"/><use href="#tick" x="-14.5" y="25"/><use href="#tick" x="11.5" y="25"/><use href="#tick" x="41.5" y="25"/>
+<g font-size="3.5" text-anchor="middle" fill="#136c65" paint-order="stroke" stroke="white" stroke-width="1.6">
+<text y="-25">112</text><text x="66" y="1.1">29</text>
+<text x="-27.5" y="26">26</text><text x="-1.5" y="26">26</text><text x="26.5" y="26">30</text>
+</g>
+<g font-size="3" text-anchor="middle">
+<text x="-40.5" y="-18">电源</text><text x="-14.5" y="-18">风扇</text>
+<text x="11.5" y="-18">照明</text><text x="41.5" y="-18">调速</text>
+<text x="-14.5" y="34">3 × Ø16.2</text><text x="41.5" y="34">Ø7.2 暂定</text>
+</g>
+</g>
+<path d="M13 115H197" stroke="#bdccce" stroke-width=".22"/>
+<g font-size="3.1">
+<text x="13" y="124">A5 横向，按 100% 打印。先核对右侧校验线。</text>
+<text x="13" y="132">实线为孔和轮廓，虚线为面圈与旋钮外径参考。四角 R6。</text>
+<path d="M140 125V131 M140 128H190 M190 125V131" stroke="#192f42" stroke-width=".24"/>
+<text x="165" y="124" text-anchor="middle">50 mm</text>
+</g>
+</g></svg>

@@ -1,0 +1,29 @@
+T20: 23/23 watertight, positive STL volumes and SHA256 verified
+PASS 20mm/GLB/Desktop-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 0.600 mm, STL vs GLB 0.0000076 mm
+PASS 20mm/GLB/Duct-100-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 20mm/GLB/Duct-125-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 20mm/GLB/Duct-75-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 20mm/GLB/Duct-80-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 20mm/GLB/Right/Duct-100-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 20mm/GLB/Right/Duct-125-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000305 mm
+PASS 20mm/GLB/Right/Duct-75-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 20mm/GLB/Right/Duct-80-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 20mm/GLB/Up/Duct-100-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000305 mm
+PASS 20mm/GLB/Up/Duct-125-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000305 mm
+PASS 20mm/GLB/Up/Duct-75-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 20mm/GLB/Up/Duct-80-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+T30: 23/23 watertight, positive STL volumes and SHA256 verified
+PASS 30mm/GLB/Desktop-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 0.600 mm, STL vs GLB 0.0000076 mm
+PASS 30mm/GLB/Duct-100-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 30mm/GLB/Duct-125-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 30mm/GLB/Duct-75-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 30mm/GLB/Duct-80-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 30mm/GLB/Right/Duct-100-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 30mm/GLB/Right/Duct-125-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000305 mm
+PASS 30mm/GLB/Right/Duct-75-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 30mm/GLB/Right/Duct-80-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 30mm/GLB/Up/Duct-100-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000305 mm
+PASS 30mm/GLB/Up/Duct-125-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000305 mm
+PASS 30mm/GLB/Up/Duct-75-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 30mm/GLB/Up/Duct-80-A.glb side 0.750 mm, pocket floors drawer/body 3.00/1.25 mm, rear magnet gap 1.100 mm, STL vs GLB 0.0000153 mm
+PASS 26/26. Duct magnet floor backing ≥0.96 mm at sampled sections. No elastic or magnetic force test.

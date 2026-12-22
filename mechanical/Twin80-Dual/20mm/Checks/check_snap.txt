@@ -1,0 +1,9 @@
+roof 1.00, retention 2 x .58, withdrawal .25 blocked by [2.1461, 2.1459]
+480 positions, axial stroke 18, peak shoulder deflection 0.63
+socket up / axial / pin 0.24604 0.2004 0.9
+button shanks, pot insertion, terminal and lead envelopes OK
+vertical sweep (-53.8, 30, -17.3, -9, -17.4, -10) 1.14136
+vertical sweep (-47.5, 26.5, -12.53, -11.73, -14.2, 0) 0.62
+vertical sweep (-47.5, 26.5, -12.93, -11.6, -0.4, 0) 2.1555
+vertical sweep (-47.5, 26.5, -13.31, -11.73, -16.9, -14.2) 4.0
+81 vertical positions with lid_mount, controls and intake

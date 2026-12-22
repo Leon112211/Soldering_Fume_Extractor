@@ -1,0 +1,22 @@
+mm | 8 axes per model | max fan bore Ø4.6 | rear includes plate, magnets and any duct seal
+20mm/GLB/Desktop-A.glb
+  ID=3.5000 OD=8.0000 T=0.8000 supportWidthAtMaxBore=1.7000 underhead=50.0000 entry=9.7000 tipGap=1.5000 mouthZ=0.0000 fanZ=-39.5000 headZ=-40.3000 crownZ=-43.3000 floorStock=1.8000 shaftGap=0.2499 headRear=7.7000 head-upper=3.6500 head-lower=6.9895 washerRear=10.7000 washer-upper=2.2500 washer-lower=7.9920
+20mm/GLB/Duct-75-A.glb
+  ID=3.5000 OD=8.0000 T=0.8000 supportWidthAtMaxBore=1.7000 underhead=50.0000 entry=9.7000 tipGap=1.5000 mouthZ=0.0000 fanZ=-39.5000 headZ=-40.3000 crownZ=-43.3000 floorStock=1.8000 shaftGap=0.2499 headRear=8.0506 head-upper=3.6500 head-lower=6.9895 washerRear=10.7421 washer-upper=2.2500 washer-lower=7.9920
+20mm/GLB/Duct-80-A.glb
+  ID=3.5000 OD=8.0000 T=0.8000 supportWidthAtMaxBore=1.7000 underhead=50.0000 entry=9.7000 tipGap=1.5000 mouthZ=0.0000 fanZ=-39.5000 headZ=-40.3000 crownZ=-43.3000 floorStock=1.8000 shaftGap=0.2499 headRear=8.0506 head-upper=3.6500 head-lower=6.9895 washerRear=10.7421 washer-upper=2.2500 washer-lower=7.9920
+20mm/GLB/Duct-100-A.glb
+  ID=3.5000 OD=8.0000 T=0.8000 supportWidthAtMaxBore=1.7000 underhead=50.0000 entry=9.7000 tipGap=1.5000 mouthZ=0.0000 fanZ=-39.5000 headZ=-40.3000 crownZ=-43.3000 floorStock=1.8000 shaftGap=0.2499 headRear=8.0506 head-upper=3.6500 head-lower=6.9895 washerRear=10.7421 washer-upper=2.2500 washer-lower=7.9920
+20mm/GLB/Duct-125-A.glb
+  ID=3.5000 OD=8.0000 T=0.8000 supportWidthAtMaxBore=1.7000 underhead=50.0000 entry=9.7000 tipGap=1.5000 mouthZ=0.0000 fanZ=-39.5000 headZ=-40.3000 crownZ=-43.3000 floorStock=1.8000 shaftGap=0.2499 headRear=8.0506 head-upper=3.6500 head-lower=6.9895 washerRear=10.7421 washer-upper=2.2500 washer-lower=7.9920
+30mm/GLB/Desktop-A.glb
+  ID=3.5000 OD=8.0000 T=0.8000 supportWidthAtMaxBore=1.7000 underhead=50.0000 entry=9.7000 tipGap=1.5000 mouthZ=0.0000 fanZ=-39.5000 headZ=-40.3000 crownZ=-43.3000 floorStock=1.8000 shaftGap=0.2499 headRear=7.7000 head-upper=3.6500 head-lower=6.9895 washerRear=10.7000 washer-upper=2.2500 washer-lower=7.9920
+30mm/GLB/Duct-75-A.glb
+  ID=3.5000 OD=8.0000 T=0.8000 supportWidthAtMaxBore=1.7000 underhead=50.0000 entry=9.7000 tipGap=1.5000 mouthZ=0.0000 fanZ=-39.5000 headZ=-40.3000 crownZ=-43.3000 floorStock=1.8000 shaftGap=0.2499 headRear=8.0506 head-upper=3.6500 head-lower=6.9895 washerRear=10.7421 washer-upper=2.2500 washer-lower=7.9920
+30mm/GLB/Duct-80-A.glb
+  ID=3.5000 OD=8.0000 T=0.8000 supportWidthAtMaxBore=1.7000 underhead=50.0000 entry=9.7000 tipGap=1.5000 mouthZ=0.0000 fanZ=-39.5000 headZ=-40.3000 crownZ=-43.3000 floorStock=1.8000 shaftGap=0.2499 headRear=8.0506 head-upper=3.6500 head-lower=6.9895 washerRear=10.7421 washer-upper=2.2500 washer-lower=7.9920
+30mm/GLB/Duct-100-A.glb
+  ID=3.5000 OD=8.0000 T=0.8000 supportWidthAtMaxBore=1.7000 underhead=50.0000 entry=9.7000 tipGap=1.5000 mouthZ=0.0000 fanZ=-39.5000 headZ=-40.3000 crownZ=-43.3000 floorStock=1.8000 shaftGap=0.2499 headRear=8.0506 head-upper=3.6500 head-lower=6.9895 washerRear=10.7421 washer-upper=2.2500 washer-lower=7.9920
+30mm/GLB/Duct-125-A.glb
+  ID=3.5000 OD=8.0000 T=0.8000 supportWidthAtMaxBore=1.7000 underhead=50.0000 entry=9.7000 tipGap=1.5000 mouthZ=0.0000 fanZ=-39.5000 headZ=-40.3000 crownZ=-43.3000 floorStock=1.8000 shaftGap=0.2499 headRear=8.0506 head-upper=3.6500 head-lower=6.9895 washerRear=10.7421 washer-upper=2.2500 washer-lower=7.9920
+PASS 10/10 assemblies passed

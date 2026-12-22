@@ -1,0 +1,79 @@
+Bambu Studio 02.09.02.65. P2S, plate 2, 0.4 mm nozzle, 0.20 mm layers, tree(auto) threshold 30 degrees.
+Original T20 project was copied to an isolated directory. Same placement and process for T30.
+Each file below was independently sliced. 317 model layers. Return code 0 for each.
+Local support, transition and interface extrusion paths checked at print heights 10.6 through 42.4 mm.
+X 94..109, Z -2..34 for T20 and -2..29 for T30, in assembly coordinates.
+Both versions: 158 layers with local support -> 0. Other support remains.
+source = original T20, source30 = original T30, slope20 and slope30 = released upper STL meshes.
+The number after each name is max vertex error in mm between the corresponding STL and the 3MF print copy.
+For all four slices the end script after layer 317 produced [error] GCodeProcessor.cpp:6045 process_T Invalid T command (T65535).
+Path review only. No G-code distributed or sent. No physical test or measured elapsed print time.
+
+source 3.857275387986192e-06 ['0.4'] 0.2 tree(auto) 30
+['; max_z_height: 63.40', '; nozzle_diameter = 0.4', '; support_threshold_angle = 30', '; support_top_z_distance = 0', '; support_type = tree(auto)']
+all window
+[94, -2, 109, 34.0] 42056 158 [42.2 42.4]
+[95, -2, 108.1, 33.0] 41583 158 [42.2 42.4]
+all support layers 212
+slope20 4.99511713769607e-07 ['0.4'] 0.2 tree(auto) 30
+['; max_z_height: 63.40', '; nozzle_diameter = 0.4', '; support_threshold_angle = 30', '; support_top_z_distance = 0', '; support_type = tree(auto)']
+all window
+[94, -2, 109, 34.0] 0 0 []
+[95, -2, 108.1, 33.0] 0 0 []
+all support layers 95
+source30 4.99511713769607e-07 ['0.4'] 0.2 tree(auto) 30
+['; max_z_height: 63.40', '; nozzle_diameter = 0.4', '; support_threshold_angle = 30', '; support_top_z_distance = 0', '; support_type = tree(auto)']
+all window
+[94, -2, 109, 29.0] 41900 158 [42.2 42.4]
+[95, -2, 108.1, 28.0] 39664 158 [42.2 42.4]
+all support layers 212
+slope30 4.99511713769607e-07 ['0.4'] 0.2 tree(auto) 30
+['; max_z_height: 63.40', '; nozzle_diameter = 0.4', '; support_threshold_angle = 30', '; support_top_z_distance = 0', '; support_type = tree(auto)']
+all window
+[94, -2, 109, 29.0] 0 0 []
+[95, -2, 108.1, 28.0] 0 0 []
+all support layers 95
+source
+wide 40983 layers 158 bounds [95.499 -0.183 95.726 -0.183 11.     1.   ] [106.962  32.04  106.962  32.089  42.4     3.   ]
+1 layers 154 11.0 41.6 at 42.4 0
+2 layers 2 41.8 42.0 at 42.4 0
+3 layers 2 42.2 42.4 at 42.4 171
+shelf 32216 layers 113 bounds [1.00789e+02 2.70000e-02 1.00771e+02 1.04000e-01 2.00000e+01 1.00000e+00] [106.962  31.676 106.962  32.089  42.4     3.   ]
+1 layers 109 20.0 41.6 at 42.4 0
+2 layers 2 41.8 42.0 at 42.4 0
+3 layers 2 42.2 42.4 at 42.4 167
+core 26996 layers 113 bounds [1.00789e+02 2.70000e-02 1.00771e+02 1.04000e-01 2.00000e+01 1.00000e+00] [106.962  31.661 106.962  31.284  42.4     3.   ]
+1 layers 109 20.0 41.6 at 42.4 0
+2 layers 2 41.8 42.0 at 42.4 0
+3 layers 2 42.2 42.4 at 42.4 124
+mag 3976 layers 72 bounds [100.839   0.715 101.046   0.715  28.2     1.   ] [103.462  32.04  103.462  32.089  42.4     3.   ]
+1 layers 68 28.2 41.6 at 42.4 0
+2 layers 2 41.8 42.0 at 42.4 0
+3 layers 2 42.2 42.4 at 42.4 29
+slope20
+wide 0
+shelf 0
+core 0
+mag 0
+source30
+wide 38881 layers 158 bounds [95.713 -0.187 95.67  -0.187 11.     1.   ] [108.244  27.111 108.443  27.434  42.4     3.   ]
+1 layers 154 11.0 41.6 at 42.4 0
+2 layers 2 41.8 42.0 at 42.4 0
+3 layers 2 42.2 42.4 at 42.4 186
+shelf 29063 layers 138 bounds [1.00411e+02 4.70000e-02 1.00790e+02 1.02000e-01 1.50000e+01 1.00000e+00] [107.713  27.111 107.819  27.434  42.4     3.   ]
+1 layers 134 15.0 41.6 at 42.4 0
+2 layers 2 41.8 42.0 at 42.4 0
+3 layers 2 42.2 42.4 at 42.4 183
+core 20388 layers 112 bounds [1.00411e+02 4.70000e-02 1.00790e+02 1.02000e-01 2.02000e+01 1.00000e+00] [106.962  27.111 106.962  26.734  42.4     3.   ]
+1 layers 108 20.2 41.6 at 42.4 0
+2 layers 2 41.8 42.0 at 42.4 0
+3 layers 2 42.2 42.4 at 42.4 130
+mag 2806 layers 70 bounds [101.216   0.715 101.046   0.715  28.6     1.   ] [103.062  27.111 103.062  27.434  42.4     3.   ]
+1 layers 66 28.6 41.6 at 42.4 0
+2 layers 2 41.8 42.0 at 42.4 0
+3 layers 2 42.2 42.4 at 42.4 31
+slope30
+wide 0
+shelf 0
+core 0
+mag 0

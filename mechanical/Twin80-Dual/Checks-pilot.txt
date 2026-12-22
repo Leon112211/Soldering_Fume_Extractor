@@ -1,0 +1,54 @@
+Assembly mm | D = rim diameter | stock = material beyond blind floor | gaps per side
+20mm/STL/01_T20_上壳_1件.stl
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000
+20mm/STL/06_T20_负压腔与双喇叭口一体件_1件.stl
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000
+20mm/STL/02_T20_一体下壳_1件.stl
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+20mm/GLB/Desktop-A.glb
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000 entry=10.0000 tipGap=1.5000
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000 entry=9.7000 tipGap=1.5000
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+20mm/GLB/Duct-75-A.glb
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000 entry=10.0000 tipGap=1.5000
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000 entry=9.7000 tipGap=1.5000
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+20mm/GLB/Duct-80-A.glb
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000 entry=10.0000 tipGap=1.5000
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000 entry=9.7000 tipGap=1.5000
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+20mm/GLB/Duct-100-A.glb
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000 entry=10.0000 tipGap=1.5000
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000 entry=9.7000 tipGap=1.5000
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+20mm/GLB/Duct-125-A.glb
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000 entry=10.0000 tipGap=1.5000
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000 entry=9.7000 tipGap=1.5000
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+30mm/STL/01_T30_上壳_1件.stl
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000
+30mm/STL/06_T30_负压腔与双喇叭口一体件_1件.stl
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000
+30mm/STL/02_T30_一体下壳_1件.stl
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+30mm/GLB/Desktop-A.glb
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000 entry=10.0000 tipGap=1.5000
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000 entry=9.7000 tipGap=1.5000
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+30mm/GLB/Duct-75-A.glb
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000 entry=10.0000 tipGap=1.5000
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000 entry=9.7000 tipGap=1.5000
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+30mm/GLB/Duct-80-A.glb
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000 entry=10.0000 tipGap=1.5000
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000 entry=9.7000 tipGap=1.5000
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+30mm/GLB/Duct-100-A.glb
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000 entry=10.0000 tipGap=1.5000
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000 entry=9.7000 tipGap=1.5000
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+30mm/GLB/Duct-125-A.glb
+  upper n=4 D=3.0000 depth=11.5000 stock(both_rear,both_front)=33.0000,44.3000 entry=10.0000 tipGap=1.5000
+  chamber n=8 D=3.0000 depth=11.2000 stock=1.8000 entry=9.7000 tipGap=1.5000
+  lower n=4 through=3.5000 counterbore=6.8000 nominalShaftGap=0.2500 nominalHeadGap=0.8000
+PASS issues=0 passed upper=48/48 chamber=96/96 lower=48/48

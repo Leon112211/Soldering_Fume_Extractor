@@ -1,0 +1,11 @@
+20mm
+  01_T20_上壳_1件.stl cut=15.729919 added=0.00000000 outside=0.00000000 uncut=0.00000000 mm³ min sampled normal wall=3.16127 mm, 3.16 mm sweep OK
+  02_T20_一体下壳_1件.stl cut=15.729919 added=0.00000000 outside=0.00000000 uncut=0.00000000 mm³ min sampled normal wall=3.16127 mm, 3.16 mm sweep OK
+  GLB 13/13, unchanged non-shell nodes=1741, max STL/GLB error=0.00002837 mm
+  13 panels × 2 halves: peak overlap=0.00000000 mm³, min Z=-51 contact=472.314 mm²
+30mm
+  01_T30_上壳_1件.stl cut=15.729919 added=0.00000000 outside=0.00000000 uncut=0.00000000 mm³ min sampled normal wall=3.16127 mm, 3.16 mm sweep OK
+  02_T30_一体下壳_1件.stl cut=15.729919 added=0.00000000 outside=0.00000000 uncut=0.00000000 mm³ min sampled normal wall=3.16127 mm, 3.16 mm sweep OK
+  GLB 13/13, unchanged non-shell nodes=1741, max STL/GLB error=0.00002837 mm
+  13 panels × 2 halves: peak overlap=0.00000000 mm³, min Z=-51 contact=472.314 mm²
+PASS 4 shell STLs, 46 unchanged STLs + Pilot, 26 GLBs and 52 panel fits

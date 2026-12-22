@@ -1,0 +1,8 @@
+Up 75 axis end mm [   8.    126.   -193.86] straight 63.9 plate+body mm3 180099.16
+Up 80 axis end mm [   8.    126.   -196.36] straight 60.4 plate+body mm3 187717.64
+Up 100 axis end mm [  12.    126.   -206.36] straight 46.4 plate+body mm3 218512.68
+Up 125 axis end mm [  21.    129.1  -229.86] straight 30 plate+body mm3 270100.84
+Right 75 axis end mm [ 146.      5.   -192.76] straight 32.0 plate+body mm3 237928.22
+Right 80 axis end mm [ 146.      6.   -192.76] straight 32.0 plate+body mm3 241605.6
+Right 100 axis end mm [ 146.     10.   -192.76] straight 32.0 plate+body mm3 257362.8
+Right 125 axis end mm [ 146.     17.   -192.76] straight 32.0 plate+body mm3 278787.53

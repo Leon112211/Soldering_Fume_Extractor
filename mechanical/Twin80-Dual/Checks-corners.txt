@@ -1,0 +1,44 @@
+与上一版 COB 直贴实件回读对比。mm、mm²、mm³。几何模型，未实测打印时间。
+20mm GLB/Desktop-A.glb 133 nodes. Changed [61, 99] bounds identical
+20mm GLB/Duct-100-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm GLB/Duct-125-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm GLB/Duct-75-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm GLB/Duct-80-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm GLB/Right/Duct-100-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm GLB/Right/Duct-125-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm GLB/Right/Duct-75-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm GLB/Right/Duct-80-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm GLB/Up/Duct-100-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm GLB/Up/Duct-125-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm GLB/Up/Duct-75-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm GLB/Up/Duct-80-A.glb 134 nodes. Changed [61, 99] bounds identical
+20mm 1715 other nodes unchanged
+01 from df5aad18bac09fc4e29055286b214399d8ee626ea12da7723627d88fdbc81197 to 81d1884feec5a25d4421d83dea77ae52fc11bfd0fcfab7e50c6f1a7b906d86d7 removed 110.624225 added 0.000000 outside 0.0000000 0.0000000
+01 Ymax 67.0000 planar contact 17.1930
+01 Ymax 63.4000 planar contact 1952.7088
+03 from 1f215c0b389cd1ea893a45ba5754c3cefa320fbc900f2fd91ef9fea4f3f8dced to e268c01bcb4d129a40adb4fdd70afca28e44a1fa0eaec19226ec4f1202394261 removed 0.000000 added 100.564450 outside 0.0000000 0.0000000
+03 Zmin 0.00000 lands 5 area Z0.001 706.8747
+03 Zmin 0.00000 lands 5 area Z0.001 706.8747
+20mm 23 watertight, 21 byte-identical incl. 13 backs. Both SVG unchanged.
+30mm GLB/Desktop-A.glb 133 nodes. Changed [61, 99] bounds identical
+30mm GLB/Duct-100-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm GLB/Duct-125-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm GLB/Duct-75-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm GLB/Duct-80-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm GLB/Right/Duct-100-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm GLB/Right/Duct-125-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm GLB/Right/Duct-75-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm GLB/Right/Duct-80-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm GLB/Up/Duct-100-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm GLB/Up/Duct-125-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm GLB/Up/Duct-75-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm GLB/Up/Duct-80-A.glb 134 nodes. Changed [61, 99] bounds identical
+30mm 1715 other nodes unchanged
+01 from 5d47012a83b41f6582540e3aefde760811e3cc8b1936cfb7c4b6987a64712634 to 5564a7f5f38e5be29817e5560be1f2999e984f74fc34cb13af913c3fc2a1d257 removed 110.624225 added 0.000000 outside 0.0000000 0.0000000
+01 Ymax 67.0000 planar contact 17.1930
+01 Ymax 63.4000 planar contact 1952.7088
+03 from 1f215c0b389cd1ea893a45ba5754c3cefa320fbc900f2fd91ef9fea4f3f8dced to e268c01bcb4d129a40adb4fdd70afca28e44a1fa0eaec19226ec4f1202394261 removed 0.000000 added 100.564450 outside 0.0000000 0.0000000
+03 Zmin 0.00000 lands 5 area Z0.001 706.8747
+03 Zmin 0.00000 lands 5 area Z0.001 706.8747
+30mm 23 watertight, 21 byte-identical incl. 13 backs. Both SVG unchanged.
+T20/T30 03 byte identical. 01+03 only. See */Checks/check_beam.txt, Checks-seats.txt and Checks-rebuild.txt for assembly, cable and lift checks.

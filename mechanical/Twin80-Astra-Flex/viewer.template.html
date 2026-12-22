@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Twin80 Astra Flex · 一体负压腔与后装风扇</title>
+<style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--ink:#1e333e;--muted:#566b74;--accent:#006e63;--border:#1a3c4d1a;font:14px/1.45 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink)}
+body{margin:0;height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;background:radial-gradient(ellipse at center,#fff 0,#f6f9fa 65%,#eff4f5);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:20px 26px 4px;z-index:2}
+strong{font-size:19px;letter-spacing:-.6px;font-weight:720}strong span{color:var(--accent);font-weight:550}
+.row,button,.bar,nav,label{display:flex;align-items:center;justify-content:center;gap:6px}
+button,select{font:inherit;cursor:pointer;border:0;background:transparent;color:inherit;font-weight:550;min-height:36px;min-width:36px;padding:0 11px;border-radius:10px;white-space:nowrap;touch-action:manipulation}
+button:hover,select:hover{background:#edf3f4}button[aria-pressed=true],button[aria-expanded=true]{background:var(--accent);color:white}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #0ba394;outline-offset:2px}
+button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.bar,nav,#panel{background:#fffffff5;border:1px solid var(--border);border-radius:15px;padding:4px;box-shadow:0 3px 12px #19394408,0 1px 2px #19394408}
+nav{gap:3px}nav button{padding:0 23px}
+#more{justify-self:end;position:relative}
+/* Keep the short trip to the panel hoverable even at slow pointer speeds. */
+@media(any-hover:hover){#more[aria-expanded=true]::after{content:'';position:absolute;inset:100% 0 auto;height:19px}}
+#moreHint{color:var(--accent);font-size:12px;font-weight:500;margin-left:6px}
+@media(hover:none) and (pointer:coarse){#moreHint{display:none}}
+main{position:relative;min-height:0;flex:1;background:radial-gradient(circle,#76919829 .8px,transparent .95px) center/23px 23px;mask-image:none}
+main:before{content:'';position:absolute;inset:0;background:linear-gradient(#f5f8f9,transparent 14%,transparent 86%,#f5f8f9);opacity:.65;pointer-events:none}
+#cv,#tags{position:absolute;inset:0;width:100%;height:100%}#cv{touch-action:none;cursor:grab;filter:drop-shadow(0 13px 10px #1b394726)}#tags{pointer-events:none}
+#load{position:absolute;top:50%;width:100%;text-align:center}
+footer{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;align-items:center;z-index:1;padding:5px 12px 22px}
+.bar{gap:2px}.bar button{padding:0 9px}.bar i{width:1px;height:17px;background:var(--border);margin:0 3px}
+input[type=range]{min-width:55px;width:clamp(105px,15vw,220px);height:30px;cursor:pointer;accent-color:var(--accent);margin:0 6px}
+output{font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted);text-align:center;min-width:44px}
+#panel{position:absolute;top:74px;right:24px;max-height:calc(100% - 88px);width:min(318px,calc(100vw - 24px));padding:14px 16px 18px;overflow:auto;z-index:4;box-shadow:0 12px 40px #15354620}
+#panel h2,#panel summary{font-size:14px;font-weight:650;margin:0 0 9px}#panel summary{margin:0;cursor:pointer;padding:12px 0 0}#panel h2 button{margin-left:auto;min-height:28px;min-width:30px;padding:0}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}#panel .links button,#panel select{background:#f0f4f5;font-size:13px;padding:0 6px}#panel .links button:hover{color:var(--accent);background:#e2f3ee}
+#panel label{justify-content:space-between;margin-top:10px;font-size:13px}#panel select{width:60%}details{border-top:1px solid var(--border);margin-top:14px}
+#tools select{padding:0 5px}button#play{background:#e5f3f0;color:var(--accent)}
+@media(max-width:760px){header{padding:12px 12px 2px}strong{font-size:16px}#more span,nav svg, strong span{display:none}nav button{padding:0 14px}footer{padding:3px 8px 13px;gap:6px}#panel{right:12px;top:62px;max-height:calc(100% - 74px)}.bar button{padding:0 6px}#action{max-width:100%}#action select{max-width:90px;padding:0 4px}#action input{width:29vw}#action:not([hidden])+.bar{margin:0 auto}footer:has(#action:not([hidden])){flex-direction:column}#more{padding:0 7px}}
+@media(max-height:510px){header{padding:4px 10px 0}footer,footer:has(#action:not([hidden])){flex-direction:row;padding:0 4px 4px}#action:not([hidden])+.bar{margin:0}#action input{width:17vw}#panel{top:51px;max-height:calc(100% - 57px)}}
+#gasketNote{position:absolute;bottom:4px;left:8px;right:8px;text-align:center;font-size:13px;color:#385962;pointer-events:none}
+@media(max-width:580px){#gasketNote{font-size:11px}#action:has(#task:not([hidden])){font-size:12px}#action input{width:22vw}}
+#gasketNote{bottom:5px;background:#f7fbfcf2;width:fit-content;max-width:94%;margin:auto;padding:5px 10px;border-radius:8px}
+#fanTools{padding:8px 12px;color:var(--accent);cursor:pointer;white-space:nowrap}
+#fanTools input{accent-color:var(--accent)}
+#fanTools:not([hidden])~#tools{margin:0}
+#gasketNote.fan{left:50%;right:auto;transform:translateX(-50%);width:max-content;max-width:96%;background:#f9fcfcf2;border-radius:10px;padding:6px 10px;box-shadow:0 1px 8px #1233}
+@media(max-width:500px){footer:has(#fanTools:not([hidden])){flex-direction:column}}
+#cobTools:not([hidden])~#tools{margin:0}
+@media(max-width:560px){footer:has(#cobTools:not([hidden])){flex-direction:column}}
+#cobTools label[hidden]{display:none}@media(max-width:560px){#cobTools{gap:3px}#cobTools button{padding-inline:6px;min-width:0}}
+#pinSteps:not([hidden]){margin:0 auto;flex-basis:auto}
+footer:has(#pinSteps:not([hidden])){display:grid;grid-template-columns:auto auto}
+#pinSteps{grid-column:1/-1;justify-self:center}
+@media(max-width:760px){footer:has(#pinSteps:not([hidden])){display:flex;flex-direction:column}#pinSteps button{font-size:12px;min-width:28px;padding:0 5px}}
+@media(max-height:510px){footer:has(#pinSteps:not([hidden])){flex-direction:row}}
+#panel{width:min(342px,calc(100vw - 24px));padding:12px 14px 14px;scrollbar-width:thin;overscroll-behavior:contain}
+#panel h2{margin-bottom:7px}
+#quickConfig{display:grid;gap:6px;padding-bottom:12px;border-bottom:1px solid var(--border);margin-bottom:10px}
+#quickCard{display:flex;align-items:center;gap:6px;background:linear-gradient(115deg,#eef4f5,#f7f9fa);border:1px solid #dde7e9;border-radius:11px;padding:5px 10px 6px 5px;margin-bottom:3px}
+#quickImage{display:block;width:54%;max-height:114px;object-fit:contain;filter:drop-shadow(0 5px 4px #19394426)}
+#quickInfo{display:grid;gap:4px;line-height:1.45;min-width:0}
+#quickStatus{font-size:12px;font-weight:600;color:var(--accent)}
+#quickColors{font-size:14px}#quickSpec{color:var(--muted);font-size:12px}
+.optionRow{display:grid;align-items:center;grid-template-columns:46px repeat(var(--count),minmax(0,1fr));gap:4px;font-size:13px}
+.optionRow button{padding:0;min-height:32px;min-width:0;border-radius:8px;background:#eff4f5;font-size:12px;font-variant-numeric:tabular-nums}
+.optionRow button[aria-pressed=true]{color:white;background:var(--accent)}
+.optionRow button.try{box-shadow:inset 0 0 0 1.6px var(--accent);background:#e6f6f3;color:#006355}
+.optionRow button.color{background:transparent}
+.color i{width:24px;height:24px;border-radius:50%;box-shadow:inset 0 0 0 1px #172b3924;outline-offset:2px}
+.color[aria-pressed=true] i{outline:2px solid var(--accent)}
+.optionRow button.color.try{box-shadow:none;background:#e3efef}
+.color.try i{outline:1px dashed var(--accent)}
+#panel h3{font-size:13px;margin:0 0 8px}#panel label{margin:8px 2px 0}
+@media(max-height:700px){#quickImage{max-height:84px}#panel .links button{min-height:30px}#quickConfig{gap:4px}}
+@media(max-width:420px){.optionRow{grid-template-columns:41px repeat(var(--count),minmax(0,1fr));gap:3px}#quickColors{font-size:13px}#quickImage{width:50%}#panel .links button{padding:0 2px}}
+#quickImage{border-radius:8px}
+@media(min-width:390px) and (max-width:760px){#more span{display:inline}#more{padding:0 8px}nav button{padding:0 10px}}
+.optionRow.slots{grid-template-columns:repeat(4,1fr)}
+.slots i{width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 1px #9aabb5}
+.optionRow.palette{grid-template-columns:repeat(9,1fr);gap:2px}
+.palette .color i{width:min(22px,6.1vw);height:min(22px,6.1vw)}
+#gripPalette{grid-template-columns:repeat(3,1fr);gap:4px}
+#gripPalette button{gap:8px;background:#f0f4f5;color:#1e3641}
+#gripPalette button[aria-pressed=true]{background:#def2ee;color:#00574c}
+#gripPalette button i{width:17px;height:17px}
+#prefTools{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#prefTools button{font-size:13px;min-height:32px;padding:0 6px;background:#edf3f5}
+#prefTools #saveColors{background:var(--accent);color:white}
+#prefStatus{font-size:12px;color:var(--accent);grid-column:1/-1;text-align:center}
+@media(max-width:440px){#pinSteps button,#landTools button{padding:0 5px;font-size:12px}#pinSteps,#landTools{gap:1px}}
+.detailTitle{display:flex;align-items:center;justify-content:space-between}
+.detailTitle button{min-height:26px;color:var(--accent);padding:0 4px}
+#beforeEdges{border:1px solid var(--accent)}
+@media(max-width:540px){#edgeTools{gap:2px}#edgeTools button{font-size:12px;padding:0 7px}footer:has(#edgeTools:not([hidden])){flex-direction:column}}
+#mountTools{display:grid;grid-template-columns:repeat(9,1fr)}
+#mountTools button{padding:0 6px;font-size:13px}
+@media(max-width:540px){#mountTools button{min-width:0;font-size:12px;padding:0 1px;min-height:31px}#mountTools{width:min(100%,370px)}}
+#plugTools button{padding:0 10px}
+#landTools [data-plug]{color:#a84012;background:#fff1e6}
+@media(max-width:440px){#landTools button,#plugTools button{min-width:0;padding:0 5px;font-size:12px}}
+@media(max-width:350px){#landTools button{padding:0 3px}}
+</style>
+<header><strong>Twin80 <span>Astra · Flex</span></strong>
+<nav aria-label="模型显示">
+<button id="home"><svg viewBox="0 0 24 24"><path d="M12 2 22 7.5v10L12 23 2 17.5v-10ZM2 7.5 12 13l10-5.5M12 13v10"/></svg>整机</button>
+<button id="explode"><svg viewBox="0 0 24 24"><path d="M12 2 22 7 12 12 2 7ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>拆解</button>
+</nav>
+<button title="更多" id="more" aria-label="更多" aria-controls="panel" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 7h4m6 0h8M3 17h9m6 0h3"/><circle cx="10" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg><span>更多</span></button></header>
+<main><canvas id="cv" aria-label="拖动旋转，滚轮或双指缩放，右键平移，双击复位"></canvas><svg id="tags"></svg><div id="gasketNote" hidden></div><div id="load">正在加载模型…</div></main>
+<footer>
+<div class="bar" id="locTools" hidden><button data-loc="locate">上定位</button><button data-loc="lowerPins">下定位</button><button data-loc="lowerInlet">进风口剖面</button><button data-loc="lowerChamber">负压腔剖面</button></div>
+<div class="bar" id="fanFitTools" hidden><button data-mount="mountFan">风扇装配</button><button data-mount="mountFanCut">螺丝剖面</button></div>
+<div class="bar" id="mountTools" hidden><button data-mount="mountLid">提盖</button><button data-mount="mountBeam">横梁</button><button data-mount="mountLidCut">磁座</button><button data-mount="mountTrim">饰板</button><button data-mount="mountBack">背面</button><button data-mount="mountSnap">卡扣</button><button data-mount="mountBase">底盖</button><button data-mount="mountBoltCut">内嵌</button><button data-mount="mountRib">补强</button></div>
+<div class="bar" id="edgeTools" hidden><button data-scene="edgeRim">进风口</button><button data-scene="edgeUpper">上角</button><button data-scene="edgeShell">下角</button><button data-scene="edgeCover">顶板</button><button id="beforeEdges">看改前</button></div>
+<div class="bar" id="pinSteps" hidden><button data-step="0">装好</button><button data-step="46">退销</button><button data-step="71">取销</button><button data-step="100">分脚</button><button data-scene="land">挡肩</button><button data-scene="flexLong">卡点</button></div>
+<div id="landTools" class="bar" hidden><button data-scene="flexLong">长脚</button><button data-scene="flexShort">短脚</button><button data-scene="land">外轴耳</button><button data-scene="landBack">内轴耳</button><button data-plug="plugFit">拉环穿销</button><button id="backHinge" onclick="document.querySelector('[data-scene=hinge]').click()">返回</button></div>
+<div class="bar" id="plugTools" hidden><button data-plug="plugSite">端盖位置</button><button data-plug="plugFit">穿销</button><button data-plug="plugFree">退销</button><button id="toFlex">脚架卡点</button></div>
+<div class="bar" id="cobTools" hidden><button data-cob="cobWide">位置</button><button data-cob="cob">灯槽</button><button data-cob="cobCut">剖面</button><button data-cob="cobPath">到 H4</button><label><input id="wires" type="checkbox" checked>引线</label></div>
+<label class="bar" id="fanTools" hidden><input type="checkbox" id="harness">走线示意</label>
+<div class="bar" id="feetTools" hidden><button data-leg="0">收起</button><button data-leg="-105">短脚</button><button data-leg="105">长脚</button></div>
+<div id="action" class="bar" hidden>
+<select id="group" aria-label="拆解范围"><option value="all">整机拆解</option><option value="housing">机壳</option><option value="air">风道</option><option value="tray">抽屉</option><option value="base">脚架拆解</option><option value="panel">面板</option></select>
+<span id="task"></span><button id="play"></button><input type="range" id="travel" min="0" max="100" value="100" aria-label="拆解进度"><output id="pct"></output>
+</div>
+<div class="bar" id="tools">
+<select id="angle" aria-label="切换视角"><option value="">视角</option><option value="front">斜视</option><option value="flat">正面</option><option value="right">侧面</option><option value="back">机背</option><option value="under">底面</option></select>
+<i></i><button id="out" aria-label="缩小" title="缩小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button id="in" aria-label="放大" title="放大"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button><i></i>
+<button id="reset" title="复位"><svg viewBox="0 0 24 24"><path d="M4 10a8.2 8.2 0 1 1 1.2 7M4 4v6h6"/></svg>复位</button>
+</div>
+</footer>
+<aside id="panel" hidden>
+<h2 class="row">配色与规格<span id="moreHint"></span><button id="close" aria-label="关闭"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></h2>
+<section id="quickConfig" aria-label="配色与规格">
+<div id="quickCard">
+<canvas id="quickImage" width="480" height="336" aria-label="所选组合的模型预览"></canvas>
+<div id="quickInfo"><span id="quickStatus"></span><b id="quickColors"></b><span id="quickSpec"></span></div>
+</div></section>
+<h3 class="detailTitle">查看细节<button data-scene="edgeRim">圆角对比 ↗</button></h3><div class="links"><button data-scene="mountLid">磁吸顶盖</button><button data-scene="mountTrim">直压饰板</button><button data-scene="mountFan">风扇安装</button><button data-scene="mountBase">底盖螺钉</button><button data-scene="hinge">脚架拆解</button><button data-scene="pads">圆角脚垫</button><button data-scene="cob">COB 线槽</button><button data-scene="fanPass">排线孔</button><button data-scene="locate">定位孔</button><button data-scene="filter">换芯</button><button data-scene="leg">折脚</button><button data-scene="rear">换板</button><button data-scene="evaFace">侧口 EVA</button><button data-scene="gasket">外排 EVA</button><button data-scene="slotClip">三边卡框</button><button data-scene="emptyClip">空框实底</button><button data-scene="plugFit">拉环穿销</button></div>
+<label>零件标注<input id="labels" type="checkbox"></label>
+<div hidden>
+<label>排风<select id="outlet"><option value="0">蜂窝板</option><option value="75">Ø75</option><option value="80">Ø80</option><option value="100">Ø100</option><option value="125">Ø125</option></select></label>
+<label>上壳<select id="upper"></select></label><label>下壳<select id="lower"></select></label><label>饰板<select id="trim"></select></label><label>旋钮<select id="knob"></select></label>
+</div>
+</aside>
+<script id="asset" type="application/octet-stream">__RAW__</script>
+<script>
+(async()=>{
+'use strict';
+const $=id=>document.getElementById(id),cv=$('cv'),root=document.documentElement;
+const bytes=Uint8Array.from(atob($('asset').textContent),c=>c.charCodeAt(0));
+const buf=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+let offset=0;
+const rgb=h=>h.replace('#','').match(/../g).map(x=>parseInt(x,16)/255)
+const parts=__META__.map(([i,t,name,g,c,n,m])=>{
+ const v=new Float32Array(buf,offset,n);offset+=4*n;const ind=new Uint32Array(buf,offset,m);offset+=4*m;
+ return {i,t,name,g,v,ind,raw:c,rgb:rgb(c),rest:v.slice()}
+});
+if(offset!==buf.byteLength)throw Error('网格数据不完整');
+const gl=cv.getContext('webgl2',{alpha:true,antialias:true,preserveDrawingBuffer:true});
+__RENDER__
+__VIEWER__
+})().catch(e=>{document.getElementById('load').textContent='模型加载失败，请使用新版浏览器打开。';console.error(e)});
+</script></html>

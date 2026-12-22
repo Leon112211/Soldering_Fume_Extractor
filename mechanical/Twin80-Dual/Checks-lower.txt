@@ -1,0 +1,84 @@
+T20, mm and mm³
+  22 identical STLs. 02 single closed mesh 30032 triangles, change 2072.497575 removed 0.0
+  L1 49.0045 [-107.5   -27.65   55.55 -100.85  -21.     57.95]
+  L2 701.4752 [-107.5   -47.2    37.   -103.35  -34.     52.  ]
+  L3 586.2488 [-107.5   -27.15    0.5  -101.35  -21.     31.5 ]
+  L4 106.2233 [-101.8632  -44.5106  -46.8     -98.2     -27.      -44.6   ]
+  R1 455.3488 [101.35 -27.15   0.5  107.5  -21.    31.5 ]
+  R2 4.4651 [100.85 -24.15  57.05 104.   -21.    57.95]
+  R3 169.7317 [102.    -49.     57.2   104.    -32.825  64.3  ]
+  GLB/Desktop-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Duct-100-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Duct-125-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Duct-75-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Duct-80-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Right/Duct-100-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Right/Duct-125-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Right/Duct-75-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Right/Duct-80-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Up/Duct-100-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Up/Duct-125-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Up/Duct-75-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Up/Duct-80-A.glb only 62 changed, STL/GLB max 7.6e-06
+  Minimum distances from added material only
+   inlet 0.35
+   chamber 0.35
+   fans 14.94698
+   upper 21.0
+   side EVA 1.25
+   filter seals 2.35478
+   fan screws 15.90322
+   case screws 19.91932
+   harness 68.5011
+   H4 leads 86.38505
+   shaft and tool Ø6.8 16.52795
+   lower locating seats 9.83836
+   side magnet insertion Ø5 1.04237
+   rear magnet insertion Ø5 1.9
+   folded legs and pads 16.89175
+  Continuous leg rotation about X, X separation >= 12.19
+  Continuous vertical assembly sweep PASS
+  232 positions, 0..226 mm. Minimum to drawer 0.35 at 0
+  Original contact faces retained. Model checks only.
+T30, mm and mm³
+  22 identical STLs. 02 single closed mesh 30032 triangles, change 2140.888928 removed 0.0
+  L1 241.7162 [-107.5   -47.2    55.55 -103.35  -21.     57.95]
+  L2 701.4752 [-107.5   -47.2    37.   -103.35  -34.     52.  ]
+  L3 577.3488 [-107.5   -27.15    0.5  -101.35  -21.     31.5 ]
+  L4 106.2233 [-101.8632  -44.5106  -46.8     -98.2     -27.      -44.6   ]
+  R1 367.7343 [101.35 -27.15   0.5  107.5  -21.    26.95]
+  R3 146.3911 [102.    -49.     62.03  103.6   -32.825  69.47 ]
+  GLB/Desktop-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Duct-100-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Duct-125-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Duct-75-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Duct-80-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Right/Duct-100-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Right/Duct-125-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Right/Duct-75-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Right/Duct-80-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Up/Duct-100-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Up/Duct-125-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Up/Duct-75-A.glb only 62 changed, STL/GLB max 7.6e-06
+  GLB/Up/Duct-80-A.glb only 62 changed, STL/GLB max 7.6e-06
+  Minimum distances from added material only
+   inlet 4.0
+   chamber 0.35
+   fans 14.94698
+   upper 21.0
+   side EVA 0.3
+   filter seals 2.53476
+   fan screws 15.90322
+   case screws 15.69283
+   harness 68.5011
+   H4 leads 92.82296
+   shaft and tool Ø6.8 11.43659
+   lower locating seats 9.5
+   side magnet insertion Ø5 1.2
+   rear magnet insertion Ø5 1.9
+   folded legs and pads 16.34585
+  Continuous leg rotation about X, X separation >= 12.19
+  Continuous vertical assembly sweep PASS
+  232 positions, 0..226 mm. Minimum to drawer 0.3 at 0
+  Original contact faces retained. Model checks only.
+PASS 26/26 assemblies, 46 STL. Only 02 changes.

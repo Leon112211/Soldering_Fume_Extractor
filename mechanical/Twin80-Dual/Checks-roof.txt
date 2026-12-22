@@ -1,0 +1,64 @@
+20mm assembly mm, mm² and mm³. Baseline: split rear corners on 03.
+23 single closed STL, 22 byte-identical. Only 01 changed.
+01 81d1884feec5a25d4421d83dea77ae52fc11bfd0fcfab7e50c6f1a7b906d86d7 -> 72bde19d2b59846d55b4719047535081099033d73c53746a4bacd014c6962390
+Loss 0.0000000, gain 11082.99136. Same bounds.
+Bed 1952.709 -> 1952.709. Left horizontal starts Y18/21/27/34 592.973 -> 0.000
+Local 0.20 layer test, peak growth beyond 1:1 (mm²) 6.108437323515378e-06
+GLB/Desktop-A.glb 133 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Duct-100-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Duct-125-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Duct-75-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Duct-80-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Right/Duct-100-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Right/Duct-125-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Right/Duct-75-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Right/Duct-80-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Up/Duct-100-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Up/Duct-125-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Up/Duct-75-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Up/Duct-80-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+Four Ø3 x 11.5 pilots in STL and 13 GLB. Axial stock past floor: left rear 33, left front 44.3, right 6.5.
+Minimum added-stock gap to lid, top magnets, PCB, COB [6.4, 6.5165, 13.954, 49.883]
+fan route / envelope gap 14.5962
+plug route / envelope gap 90.1468
+H4 route / envelope gap 82.8816
+1 V 104.6463 [-101.8632   27.      -46.8     -98.2      42.      -44.6   ] gap to node 28 1.90000
+2 V 4249.8217 [-107.5   18.   -28.   -89.    42.   -16. ] gap to node 9 4.85000
+3 V 1521.3310 [-107.5   21.     0.5 -101.    52.8   31.5] gap to node 7 0.00000
+4 stop V 326.0486 [-107.5    34.     37.   -103.35   52.8    52.  ] gap to node 63 0.35000
+4 lip V 284.9032 [-107.5    21.     55.55 -100.5    52.8    57.95] gap to node 63 0.35000
+5 V 4596.2407 [-107.5   18.    78.   -94.    52.8   90. ] gap to node 0 1.07384
+Rear 176.8 x 87.3 air window clear, fan and inlet outside added stock.
+PASS. Geometric checks only. No measured print time, fit, airflow or thermal test.
+30mm assembly mm, mm² and mm³. Baseline: split rear corners on 03.
+23 single closed STL, 22 byte-identical. Only 01 changed.
+01 5564a7f5f38e5be29817e5560be1f2999e984f74fc34cb13af913c3fc2a1d257 -> 13531b8c5b86cad3b4d1abe3b06c112933c1e06487c61e88546f19136b66b187
+Loss 0.0000000, gain 11021.27033. Same bounds.
+Bed 1952.709 -> 1952.709. Left horizontal starts Y18/21/27/34 579.381 -> 0.000
+Local 0.20 layer test, peak growth beyond 1:1 (mm²) 6.108437323515378e-06
+GLB/Desktop-A.glb 133 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Duct-100-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Duct-125-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Duct-75-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Duct-80-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Right/Duct-100-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Right/Duct-125-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Right/Duct-75-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Right/Duct-80-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Up/Duct-100-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Up/Duct-125-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Up/Duct-75-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+GLB/Up/Duct-80-A.glb 134 nodes. Only 61 geometry changed. Same envelope, rear clear.
+Four Ø3 x 11.5 pilots in STL and 13 GLB. Axial stock past floor: left rear 33, left front 44.3, right 6.5.
+Minimum added-stock gap to lid, top magnets, PCB, COB [6.4, 6.5165, 13.954, 49.883]
+fan route / envelope gap 14.5962
+plug route / envelope gap 90.1468
+H4 route / envelope gap 82.8816
+1 V 104.6463 [-101.8632   27.      -46.8     -98.2      42.      -44.6   ] gap to node 28 1.90000
+2 V 4249.8217 [-107.5   18.   -28.   -89.    42.   -16. ] gap to node 9 4.85000
+3 V 1465.6448 [-107.5   21.     0.5 -101.    52.8   31.5] gap to node 7 0.00000
+4 stop V 326.0486 [-107.5    34.     37.   -103.35   52.8    52.  ] gap to node 63 0.35000
+4 lip V 278.8683 [-107.5    21.     55.55 -103.35   52.8    57.95] gap to node 63 0.35000
+5 V 4596.2407 [-107.5   18.    78.   -94.    52.8   90. ] gap to node 0 1.07384
+Rear 176.8 x 87.3 air window clear, fan and inlet outside added stock.
+PASS. Geometric checks only. No measured print time, fit, airflow or thermal test.
